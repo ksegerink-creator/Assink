@@ -1,59 +1,68 @@
-title: "ISO 3834-2 en EN 1090-1: wat betekenen ze voor uw laswerk?"
+title: 'ISO 3834-2 en EN 1090-1: wat betekenen ze voor uw laswerk?'
 slug: iso-3834-2-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk
-date: "2026-11-23"
-intro: Wie laswerk uitbesteedt, krijgt vroeg of laat te maken met
-  certificeringen als ISO 3834-2 en EN 1090-1. Voor een inkoper of
-  werkvoorbereider is het niet altijd direct duidelijk wat deze normen concreet
-  betekenen voor een order. In dit artikel leggen we in gewone taal uit waar
-  beide normen op toezien en wat u er als opdrachtgever daadwerkelijk aan heeft.
-  Assink & Schipholt is gecertificeerd volgens ISO 9001, ISO 3834-2 en EN
-  1090-1.
+date: '2026-11-23'
+intro: >-
+  Wie laswerk uitbesteedt, krijgt vroeg of laat te maken met certificeringen als
+  ISO 3834-2 en EN 1090-1. Voor een inkoper of werkvoorbereider is het niet
+  altijd direct duidelijk wat deze normen concreet betekenen voor een order. In
+  dit artikel leggen we in gewone taal uit waar beide normen op toezien en wat u
+  er als opdrachtgever daadwerkelijk aan heeft. Assink & Schipholt is
+  gecertificeerd volgens ISO 9001, ISO 3834-2 en EN 1090-1.
 secties:
-  - kop: "ISO 3834-2: kwaliteitseisen voor smeltlassen"
+  - kop: 'ISO 3834-2: kwaliteitseisen voor smeltlassen'
     alineas:
-      - "ISO 3834-2 is een internationale norm die eisen stelt aan de
+      - >-
+        ISO 3834-2 is een internationale norm die eisen stelt aan de
         kwaliteitsbeheersing rond smeltlassen, zoals TIG, MIG en MAG. Het gaat
         niet om een losse keuring van een eindproduct, maar om het hele proces
         eromheen: hoe een lasbedrijf lasmethodes vastlegt, hoe lassers
         gekwalificeerd worden, hoe materialen en lasconsumables beheerd worden,
-        en hoe afwijkingen worden opgevolgd."
-      - Voor een opdrachtgever betekent dit dat een gecertificeerd bedrijf niet
+        en hoe afwijkingen worden opgevolgd.
+      - >-
+        Voor een opdrachtgever betekent dit dat een gecertificeerd bedrijf niet
         ad hoc last, maar werkt volgens vastgelegde en herhaalbare procedures.
         De norm dwingt af dat lasmethodes per verbinding en materiaal
         gedocumenteerd zijn, en dat lassers over geldige kwalificaties
         beschikken die passen bij het werk dat ze uitvoeren.
-  - kop: "EN 1090-1: CE-markering van staalconstructies"
+    lijst: []
+  - kop: 'EN 1090-1: CE-markering van staalconstructies'
     alineas:
-      - "EN 1090-1 regelt de CE-markering van constructieve staal- en
+      - >-
+        EN 1090-1 regelt de CE-markering van constructieve staal- en
         aluminiumconstructies die op de Europese markt gebracht worden. De norm
         verplicht een fabrikant om een Factory Production Control (FPC) systeem
         te voeren: een intern kwaliteitssysteem waarmee wordt aangetoond dat een
         constructie voldoet aan de opgegeven eigenschappen, van materiaalinkoop
-        tot en met de uiteindelijke maatcontrole."
-      - "In de praktijk betekent EN 1090-1 dat een constructie traceerbaar is:
+        tot en met de uiteindelijke maatcontrole.
+      - >-
+        In de praktijk betekent EN 1090-1 dat een constructie traceerbaar is:
         welk materiaal is gebruikt, welke lasmethode is toegepast, en welke
         controles zijn uitgevoerd voordat het product de deur uitging. Voor een
         inkoper is dit relevant omdat de CE-markering een directe eis kan zijn
-        bij het verwerken van staalconstructies in een groter project of
-        gebouw."
+        bij het verwerken van staalconstructies in een groter project of gebouw.
+    lijst: []
   - kop: Wat heeft een inkoper er concreet aan?
     alineas:
-      - "Beide normen samen zorgen voor een aantal zaken die direct raken aan de
+      - >-
+        Beide normen samen zorgen voor een aantal zaken die direct raken aan de
         betrouwbaarheid van een order: vastgelegde lasmethodes per verbinding,
         gekwalificeerde lassers die aantoonbaar bevoegd zijn voor het
         uitgevoerde werk, maatcontrole op het eindproduct, en herleidbaarheid
         van materiaal en proces per order. Dat laatste is met name van belang
-        wanneer achteraf vragen ontstaan over een specifieke partij of
-        levering."
-      - "Voor machinebouwers en industriële opdrachtgevers scheelt dit eigen
+        wanneer achteraf vragen ontstaan over een specifieke partij of levering.
+      - >-
+        Voor machinebouwers en industriële opdrachtgevers scheelt dit eigen
         controlewerk: de kwaliteitsborging zit al in het proces van de
         leverancier verankerd, in plaats van dat elke order los gekeurd moet
-        worden."
-      - Meer over hoe wij kwaliteit borgen binnen onze processen leest u op <a
+        worden.
+      - >-
+        Meer over hoe wij kwaliteit borgen binnen onze processen leest u op <a
         href="/kwaliteit/">onze kwaliteitspagina</a>.
+    lijst: []
   - kop: Lasmethodes en nabehandeling in de praktijk
     alineas:
-      - 'In onze werkplaats passen wij TIG, MIG, MAG en laserlassen toe,
+      - >-
+        In onze werkplaats passen wij TIG, MIG, MAG en laserlassen toe,
         afhankelijk van materiaal en verbinding. MIG met inert gas wordt
         gebruikt bij RVS en aluminium, MAG met actief gas bij staal. Bij
         RVS-laswerk hoort naast de juiste lasmethode ook de juiste
@@ -61,26 +70,33 @@ secties:
         het lassen om de beschermende oxidelaag te herstellen. Meer hierover
         leest u in ons artikel <a
         href="/kennisbank/waarom-rvs-passiveren-na-het-lassen/">over passiveren
-        van RVS na het lassen</a>.'
+        van RVS na het lassen</a>.
+    lijst: []
 faq:
   - vraag: Is ISO 3834-2 hetzelfde als een laskeuring per product?
-    antwoord: Nee. ISO 3834-2 stelt eisen aan het hele proces rond smeltlassen,
-      zoals vastgelegde lasmethodes, kwalificatie van lassers en
-      materiaalbeheer, in plaats van een losse keuring achteraf per product.
+    antwoord: >-
+      Nee. ISO 3834-2 stelt eisen aan het hele proces rond smeltlassen, zoals
+      vastgelegde lasmethodes, kwalificatie van lassers en materiaalbeheer, in
+      plaats van een losse keuring achteraf per product.
   - vraag: Wanneer is EN 1090-1 van toepassing?
-    antwoord: EN 1090-1 is van toepassing op constructieve staal- en
+    antwoord: >-
+      EN 1090-1 is van toepassing op constructieve staal- en
       aluminiumconstructies die op de Europese markt gebracht worden en
       CE-markering nodig hebben.
   - vraag: Wat vraagt u van mij als opdrachtgever om een order te kunnen beoordelen?
-    antwoord: Wij vragen bij een aanvraag een PDF-tekening en een 3D STEP-bestand,
-      zodat wij materiaal, lasmethode en maatcontrole correct kunnen vastleggen
-      voor uw order.
+    antwoord: >-
+      Wij vragen bij een aanvraag een PDF-tekening en een 3D STEP-bestand, zodat
+      wij materiaal, lasmethode en maatcontrole correct kunnen vastleggen voor
+      uw order.
   - vraag: Borgt certificering ook de herleidbaarheid van materiaal?
-    antwoord: Ja, zowel ISO 3834-2 als EN 1090-1 vereisen dat materiaal en proces
-      per order herleidbaar zijn, zodat achteraf duidelijk is welk materiaal en
+    antwoord: >-
+      Ja, zowel ISO 3834-2 als EN 1090-1 vereisen dat materiaal en proces per
+      order herleidbaar zijn, zodat achteraf duidelijk is welk materiaal en
       welke lasmethode gebruikt zijn.
-gepubliceerd: false
+gepubliceerd: true
+diensten: []
 seo:
-  title: "ISO 3834-2 en EN 1090-1: betekenis voor uw laswerk"
-  description: Wat betekenen ISO 3834-2 en EN 1090-1 voor een inkoper? Uitleg over
+  title: 'ISO 3834-2 en EN 1090-1: betekenis voor uw laswerk'
+  description: >-
+    Wat betekenen ISO 3834-2 en EN 1090-1 voor een inkoper? Uitleg over
     lasmethodes, lasserskwalificatie, maatcontrole en herleidbaarheid per order.
