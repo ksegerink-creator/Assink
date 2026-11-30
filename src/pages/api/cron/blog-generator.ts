@@ -130,6 +130,80 @@ const ARTICLE_TOOL = {
   },
 };
 
+interface Artikel {
+  title: string;
+  intro: string;
+  secties: { kop: string; alineas: string[]; lijst?: string[] }[];
+  faq: { vraag: string; antwoord: string }[];
+  seoTitle: string;
+  seoDescription: string;
+}
+
+/** Fout in de vórm van het modelantwoord, niet in de verbinding of de inhoud. */
+class ModelVormFout extends Error {}
+
+/**
+ * Controleert of het model werkelijk de afgesproken vorm heeft geleverd.
+ *
+ * Waarom dit nodig is: de tool-invoer werd hiervoor met een `as`-cast naar het
+ * verwachte type gedwongen. Een cast is een belofte aan TypeScript, geen
+ * controle bij het draaien. Toen het model op 30 november 2026 `secties` niet
+ * als lijst teruggaf, liep de run stuk op "artikel.secties.map is not a
+ * function" — een melding die niet vertelt wélk veld fout was, en die pas in
+ * de storingsmail zichtbaar werd. Nu benoemt de fout het veld, en probeert de
+ * aanroeper het eerst nog een keer.
+ */
+function leesArtikel(invoer: unknown): Artikel {
+  const fout = (veld: string, gekregen: unknown) =>
+    new ModelVormFout(`veld "${veld}" klopt niet: ${beschrijf(gekregen)}`);
+
+  if (typeof invoer !== "object" || invoer === null) throw fout("(geheel)", invoer);
+  const a = invoer as Record<string, unknown>;
+
+  for (const veld of ["title", "intro", "seoTitle", "seoDescription"] as const) {
+    if (typeof a[veld] !== "string" || !a[veld]) throw fout(veld, a[veld]);
+  }
+  if (!Array.isArray(a.secties) || a.secties.length === 0) throw fout("secties", a.secties);
+  if (!Array.isArray(a.faq) || a.faq.length === 0) throw fout("faq", a.faq);
+
+  const secties = a.secties.map((s, i) => {
+    if (typeof s !== "object" || s === null) throw fout(`secties[${i}]`, s);
+    const sec = s as Record<string, unknown>;
+    if (typeof sec.kop !== "string" || !sec.kop) throw fout(`secties[${i}].kop`, sec.kop);
+    if (!Array.isArray(sec.alineas) || sec.alineas.some((x) => typeof x !== "string")) {
+      throw fout(`secties[${i}].alineas`, sec.alineas);
+    }
+    const lijst = Array.isArray(sec.lijst) ? sec.lijst.filter((x): x is string => typeof x === "string") : [];
+    return { kop: sec.kop, alineas: sec.alineas as string[], ...(lijst.length ? { lijst } : {}) };
+  });
+
+  const faq = a.faq.map((v, i) => {
+    if (typeof v !== "object" || v === null) throw fout(`faq[${i}]`, v);
+    const q = v as Record<string, unknown>;
+    if (typeof q.vraag !== "string" || !q.vraag) throw fout(`faq[${i}].vraag`, q.vraag);
+    if (typeof q.antwoord !== "string" || !q.antwoord) throw fout(`faq[${i}].antwoord`, q.antwoord);
+    return { vraag: q.vraag, antwoord: q.antwoord };
+  });
+
+  return {
+    title: a.title as string,
+    intro: a.intro as string,
+    secties,
+    faq,
+    seoTitle: a.seoTitle as string,
+    seoDescription: a.seoDescription as string,
+  };
+}
+
+/** Korte omschrijving van wat er in plaats van het verwachte veld stond. */
+function beschrijf(waarde: unknown): string {
+  if (waarde === undefined) return "ontbreekt";
+  if (waarde === null) return "is null";
+  if (Array.isArray(waarde)) return waarde.length ? `is een lijst van ${waarde.length}` : "is een lege lijst";
+  if (typeof waarde === "string") return waarde ? `is de tekst "${waarde.slice(0, 40)}"` : "is een lege tekst";
+  return `is van het type ${typeof waarde}`;
+}
+
 function slugify(s: string): string {
   return s
     .normalize("NFKD")
@@ -310,46 +384,60 @@ export const GET: APIRoute = async ({ request }) => {
       : "";
 
     // ── Artikel laten schrijven ────────────────────────────────────────────
-    const aiRes = await fetch("https://api.anthropic.com/v1/messages", {
-      method: "POST",
-      headers: {
-        "x-api-key": anthropicKey,
-        "anthropic-version": "2023-06-01",
-        "content-type": "application/json",
-      },
-      body: JSON.stringify({
-        model: MODEL,
-        max_tokens: 4096,
-        system: SYSTEM_PROMPT,
-        messages: [
-          {
-            role: "user",
-            content: `Schrijf een artikel over: "${onderwerp.data.titel}"\n\nInstructie: ${onderwerp.data.onderwerp}${
-              onderwerp.data.kernwoord ? `\n\nRicht je waar natuurlijk op de zoekterm: "${onderwerp.data.kernwoord}".` : ""
-            }${bestaandeArtikelen}`,
-          },
-        ],
-        tools: [ARTICLE_TOOL],
-        tool_choice: { type: "tool", name: "write_article" },
-      }),
-    });
-    if (!aiRes.ok) {
-      throw new Error(`Anthropic API-fout: ${aiRes.status} ${await aiRes.text()}`);
-    }
-    const aiData = (await aiRes.json()) as {
-      content: { type: string; input?: Record<string, unknown> }[];
+    // Eén keer vragen, en bij een antwoord in de verkeerde vorm één keer
+    // opnieuw. Een tweede poging kost een paar seconden; een mislukte run kost
+    // een week, want de cron komt pas na de inhaalslag terug.
+    const vraagArtikel = async (): Promise<Artikel> => {
+      const aiRes = await fetch("https://api.anthropic.com/v1/messages", {
+        method: "POST",
+        headers: {
+          "x-api-key": anthropicKey,
+          "anthropic-version": "2023-06-01",
+          "content-type": "application/json",
+        },
+        body: JSON.stringify({
+          model: MODEL,
+          max_tokens: 4096,
+          system: SYSTEM_PROMPT,
+          messages: [
+            {
+              role: "user",
+              content: `Schrijf een artikel over: "${onderwerp.data.titel}"\n\nInstructie: ${onderwerp.data.onderwerp}${
+                onderwerp.data.kernwoord ? `\n\nRicht je waar natuurlijk op de zoekterm: "${onderwerp.data.kernwoord}".` : ""
+              }${bestaandeArtikelen}`,
+            },
+          ],
+          tools: [ARTICLE_TOOL],
+          tool_choice: { type: "tool", name: "write_article" },
+        }),
+      });
+      if (!aiRes.ok) {
+        throw new Error(`Anthropic API-fout: ${aiRes.status} ${await aiRes.text()}`);
+      }
+      const aiData = (await aiRes.json()) as {
+        content: { type: string; input?: Record<string, unknown> }[];
+      };
+      const toolUse = aiData.content.find((b) => b.type === "tool_use");
+      if (!toolUse?.input) throw new ModelVormFout("het model gaf geen gestructureerd antwoord terug");
+      return leesArtikel(toolUse.input);
     };
-    const toolUse = aiData.content.find((b) => b.type === "tool_use");
-    if (!toolUse?.input) throw new Error("Geen gestructureerd antwoord van het model ontvangen.");
 
-    const artikel = toolUse.input as {
-      title: string;
-      intro: string;
-      secties: { kop: string; alineas: string[]; lijst?: string[] }[];
-      faq: { vraag: string; antwoord: string }[];
-      seoTitle: string;
-      seoDescription: string;
-    };
+    let artikel: Artikel;
+    try {
+      artikel = await vraagArtikel();
+    } catch (eerste) {
+      if (!(eerste instanceof ModelVormFout)) throw eerste;
+      console.warn("[blog-generator] eerste poging afgekeurd:", eerste.message);
+      try {
+        artikel = await vraagArtikel();
+      } catch (tweede) {
+        if (!(tweede instanceof ModelVormFout)) throw tweede;
+        throw new Error(
+          `Het model gaf twee keer een antwoord in de verkeerde vorm terug. ` +
+            `Eerste poging: ${eerste.message}. Tweede poging: ${tweede.message}.`,
+        );
+      }
+    }
 
     const slug = slugify(artikel.title);
     const vandaag = new Date().toISOString().slice(0, 10);
@@ -364,11 +452,7 @@ export const GET: APIRoute = async ({ request }) => {
       slug,
       date: vandaag,
       intro: artikel.intro,
-      secties: artikel.secties.map((s) => ({
-        kop: s.kop,
-        alineas: s.alineas,
-        ...(s.lijst?.length ? { lijst: s.lijst } : {}),
-      })),
+      secties: artikel.secties,
       faq: artikel.faq,
       gepubliceerd: false,
       seo: { title: artikel.seoTitle, description: artikel.seoDescription },
