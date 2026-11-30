@@ -1,5 +1,5 @@
-# Alle pagina's uit https://assinkschipholt.nl/sitemap-index.xml
-# Gegenereerd met: node scripts/url-lijst.mjs (2026-11-04)
+# Alle pagina's uit de sitemap van de Apache-build
+# Gegenereerd met: node scripts/url-lijst.mjs --build (2026-11-30)
 # Redirects van oude URL's staan niet hier maar in src/data/redirects.ts;
 # scripts/check-apache.mjs controleert die apart.
 /
@@ -44,14 +44,9 @@
 /de/semicon/
 /de/vacatures/
 /de/vacatures/bankwerker-lasser/
-/de/vacatures/constructiebankwerker-lasser-bbl/
-/de/vacatures/constructiebankwerker-lasser-junior/
-/de/vacatures/constructiebankwerker-lasser-senior/
 /de/vacatures/gepensioneerde-chauffeur/
-/de/vacatures/junior-laser-operator/
 /de/vacatures/kanter-zetter/
 /de/vacatures/stage/
-/de/vacatures/vakantiewerk/
 /de/vacatures/werkvoorbereider-tekenaar/
 /de/verspaning/
 /defensie/
@@ -92,14 +87,9 @@
 /en/semicon/
 /en/vacatures/
 /en/vacatures/bankwerker-lasser/
-/en/vacatures/constructiebankwerker-lasser-bbl/
-/en/vacatures/constructiebankwerker-lasser-junior/
-/en/vacatures/constructiebankwerker-lasser-senior/
 /en/vacatures/gepensioneerde-chauffeur/
-/en/vacatures/junior-laser-operator/
 /en/vacatures/kanter-zetter/
 /en/vacatures/stage/
-/en/vacatures/vakantiewerk/
 /en/vacatures/werkvoorbereider-tekenaar/
 /en/verspaning/
 /industriele-behuizing/
@@ -108,7 +98,9 @@
 /kennisbank/aluminium-lassen-waarom-warmte-inbreng-bepaalt-of-het-maatvast-blijft/
 /kennisbank/aluminium-plaatbewerking-wat-anders-gaat-dan-bij-staal-en-rvs/
 /kennisbank/een-metaalbedrijf-kiezen-in-twente-waar-let-een-inkoper-op/
+/kennisbank/glasparelstralen-van-rvs-en-aluminium-wanneer-kies-je-ervoor/
 /kennisbank/industriele-behuizingen-op-maat-rvs-aluminium/
+/kennisbank/iso-3834-2-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk/
 /kennisbank/lasersnijden-versus-buislasersnijden-wanneer-kiest-u-wat/
 /kennisbank/machinebouw-uitbesteden-ervaren-metaalpartner/
 /kennisbank/ontbramen-van-plaatwerk-waarom-die-stap-niet-overgeslagen-mag-worden/
@@ -117,6 +109,7 @@
 /kennisbank/rvs-304-of-316-welke-kies-je-voor-plaatwerk-en-laswerk/
 /kennisbank/rvs-frame-laten-maken-wat-de-werkvoorbereider-van-u-nodig-heeft/
 /kennisbank/rvs-plaatwerk-voor-medische-apparatuur-waar-let-je-op/
+/kennisbank/tekening-aanleveren-voor-plaatwerk-wat-moet-erop-staan/
 /kennisbank/verspaning-uitbesteden-wat-wij-zelf-doen-en-wat-de-partner-doet/
 /kennisbank/waarom-rvs-passiveren-na-het-lassen/
 /kennisbank/wat-maakt-een-buislaser-uniek/
@@ -146,13 +139,8 @@
 /semicon/
 /vacatures/
 /vacatures/bankwerker-lasser/
-/vacatures/constructiebankwerker-lasser-bbl/
-/vacatures/constructiebankwerker-lasser-junior/
-/vacatures/constructiebankwerker-lasser-senior/
 /vacatures/gepensioneerde-chauffeur/
-/vacatures/junior-laser-operator/
 /vacatures/kanter-zetter/
 /vacatures/stage/
-/vacatures/vakantiewerk/
 /vacatures/werkvoorbereider-tekenaar/
 /verspaning/
