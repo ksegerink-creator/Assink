@@ -1,92 +1,116 @@
-title: "TIG, MIG of MAG lassen: welk lasproces past bij welk materiaal?"
+title: 'TIG, MIG of MAG lassen: welk lasproces past bij welk materiaal?'
 slug: tig-mig-of-mag-lassen-welk-lasproces-past-bij-welk-materiaal
-date: "2026-12-01"
-intro: "Bij elke laswerkaanvraag speelt dezelfde vraag: welk lasproces past bij
-  dit materiaal en dit onderdeel? TIG, MIG en MAG lassen verschillen in
+date: '2026-12-01'
+intro: >-
+  Bij elke laswerkaanvraag speelt dezelfde vraag: welk lasproces past bij dit
+  materiaal en dit onderdeel? TIG, MIG en MAG lassen verschillen in
   warmte-inbreng, snelheid en afwerking, en die verschillen bepalen de keuze
   meer dan persoonlijke voorkeur. In dit artikel zetten we de drie processen
   naast elkaar en geven we aan wanneer wij welk proces inzetten bij staal, RVS
-  en aluminium."
+  en aluminium.
 secties:
   - kop: Het verschil tussen TIG, MIG en MAG
     alineas:
-      - TIG lassen (Tungsten Inert Gas) werkt met een niet-afsmeltende
+      - >-
+        TIG lassen (Tungsten Inert Gas) werkt met een niet-afsmeltende
         wolfraamelektrode en inert beschermgas. De lasser voert het
         toevoegmateriaal apart toe, wat een laag, goed te sturen laspervermogen
         geeft. Dat maakt TIG geschikt voor dunne plaat en voor lassen waar het
         oog op de naad valt.
-      - MIG lassen (Metal Inert Gas) gebruikt een afsmeltende draadelektrode
+      - >-
+        MIG lassen (Metal Inert Gas) gebruikt een afsmeltende draadelektrode
         onder inert gas. Het proces is sneller dan TIG en brengt meer materiaal
         per tijdseenheid aan, met een iets grovere maar nog steeds nette naad.
-      - MAG lassen (Metal Active Gas) lijkt qua uitvoering op MIG, maar werkt
+      - >-
+        MAG lassen (Metal Active Gas) lijkt qua uitvoering op MIG, maar werkt
         met een actief beschermgas. Dat actieve gas is geschikt voor staal, waar
         het de boogstabiliteit en indringing verbetert.
-  - kop: "RVS en aluminium: TIG of MIG met inert gas"
+    lijst: []
+  - kop: 'RVS en aluminium: TIG of MIG met inert gas'
     alineas:
-      - Bij RVS 304 en RVS 316 en bij aluminium gebruiken wij inert gas, dus TIG
+      - >-
+        Bij RVS 304 en RVS 316 en bij aluminium gebruiken wij inert gas, dus TIG
         of MIG. Inert gas reageert niet met het smeltbad, wat nodig is om de
         materiaaleigenschappen en de corrosiebestendigheid van RVS niet aan te
         tasten en om oxidatie van aluminium tijdens het lassen te beperken.
-      - TIG kiezen wij bij dunne plaat en bij zichtwerk in RVS en aluminium,
+      - >-
+        TIG kiezen wij bij dunne plaat en bij zichtwerk in RVS en aluminium,
         waar een nette, gecontroleerde naad belangrijker is dan lassnelheid. MIG
         is een logische keuze zodra het om grotere lasnaadlengtes of dikkere
         plaat gaat en de laskwaliteit nog steeds voldoende beheersbaar moet
         blijven.
-      - Bij aluminium speelt daarnaast de warmte-inbreng een rol voor de
+      - >-
+        Bij aluminium speelt daarnaast de warmte-inbreng een rol voor de
         maatvastheid van het onderdeel; dat lichten we toe in <a
         href="/kennisbank/aluminium-lassen-waarom-warmte-inbreng-bepaalt-of-het-maatvast-blijft/">dit
         artikel over aluminium lassen</a>.
-  - kop: "Staal: MAG lassen met actief gas"
+    lijst: []
+  - kop: 'Staal: MAG lassen met actief gas'
     alineas:
-      - Voor staal zetten wij MAG lassen in. Het actieve beschermgas past bij de
+      - >-
+        Voor staal zetten wij MAG lassen in. Het actieve beschermgas past bij de
         eigenschappen van staal en levert een stabiele boog en goede indringing,
         ook bij hogere lassnelheden. Daarmee is MAG het aangewezen proces voor
         constructiewerk en plaatwerk in staal waar efficiëntie en een
         betrouwbare verbinding voorop staan.
+    lijst: []
   - kop: Laserlassen als vierde mogelijkheid
     alineas:
-      - Naast TIG, MIG en MAG hebben wij laserlassen in huis. Dit proces werkt
+      - >-
+        Naast TIG, MIG en MAG hebben wij laserlassen in huis. Dit proces werkt
         met een geconcentreerde warmtebron en een smalle lasnaad, met als
         resultaat minder warmte-inbreng in het omliggende materiaal en een
         strakke, vlakke naad. Dat maakt laserlassen interessant voor onderdelen
         waar vervorming of een opvallende lasrups ongewenst is.
-      - Welk proces het beste past bij een specifieke RVS-toepassing, puntlassen
+      - >-
+        Welk proces het beste past bij een specifieke RVS-toepassing, puntlassen
         of laserlassen, bespreken we in <a
         href="/kennisbank/puntlassen-of-laserlassen-bij-rvs-wanneer-kies-je-wat/">dit
         artikel</a>.
-  - kop: "Nabehandeling: passiveren bij RVS"
+    lijst: []
+  - kop: 'Nabehandeling: passiveren bij RVS'
     alineas:
-      - Na het lassen van RVS passiveren wij het werkstuk. Lassen beïnvloedt de
+      - >-
+        Na het lassen van RVS passiveren wij het werkstuk. Lassen beïnvloedt de
         oxidelaag die RVS zijn corrosiebestendigheid geeft, en passiveren
         herstelt die laag. Deze stap volgt op ontbramen en, waar nodig,
         glasparelstralen, en is onderdeel van onze standaard nabehandeling bij
         RVS-laswerk.
+    lijst: []
   - kop: Wat wij nodig hebben om het juiste proces te bepalen
     alineas:
-      - Om te beoordelen welk lasproces en welke lasvolgorde passen bij een
+      - >-
+        Om te beoordelen welk lasproces en welke lasvolgorde passen bij een
         onderdeel, vragen wij om een PDF-tekening en een 3D STEP-bestand.
         Daarmee kunnen wij materiaal, plaatdikte, lasnaadlengte en zichtbaarheid
         van de naad meewegen in het advies. Meer over onze laswerkzaamheden
         staat op <a href="/plaatwerk/lassen/">onze pagina over lassen</a>.
+    lijst: []
 faq:
   - vraag: Wat is het verschil tussen MIG en MAG lassen?
-    antwoord: MIG lassen gebruikt inert gas en is geschikt voor materialen als RVS
-      en aluminium, waar het beschermgas niet met het smeltbad mag reageren. MAG
+    antwoord: >-
+      MIG lassen gebruikt inert gas en is geschikt voor materialen als RVS en
+      aluminium, waar het beschermgas niet met het smeltbad mag reageren. MAG
       lassen gebruikt actief gas en is het aangewezen proces voor staal.
   - vraag: Wanneer kies je TIG boven MIG bij RVS of aluminium?
-    antwoord: TIG kiezen wij bij dunne plaat en bij zichtwerk, waar een nette en
-      goed controleerbare naad belangrijker is dan lassnelheid. Bij grotere
+    antwoord: >-
+      TIG kiezen wij bij dunne plaat en bij zichtwerk, waar een nette en goed
+      controleerbare naad belangrijker is dan lassnelheid. Bij grotere
       lasnaadlengtes of dikkere plaat is MIG vaak efficiënter.
   - vraag: Kan staal ook met TIG of MIG gelast worden?
-    antwoord: Dat kan technisch, maar voor staal gebruiken wij standaard MAG lassen
-      met actief gas, omdat dit de boogstabiliteit en indringing bij staal
+    antwoord: >-
+      Dat kan technisch, maar voor staal gebruiken wij standaard MAG lassen met
+      actief gas, omdat dit de boogstabiliteit en indringing bij staal
       verbetert.
   - vraag: Wordt RVS na het lassen nog nabehandeld?
-    antwoord: Ja. Na het lassen van RVS passiveren wij het werkstuk, voorafgegaan
-      door ontbramen en waar nodig glasparelstralen, om de beschermende
-      oxidelaag te herstellen.
-gepubliceerd: false
+    antwoord: >-
+      Ja. Na het lassen van RVS passiveren wij het werkstuk, voorafgegaan door
+      ontbramen en waar nodig glasparelstralen, om de beschermende oxidelaag te
+      herstellen.
+gepubliceerd: true
+diensten: []
 seo:
-  title: "TIG of MIG lassen: welk proces past bij uw materiaal?"
-  description: "TIG, MIG of MAG lassen: het verschil en wanneer welk proces past
-    bij staal, RVS en aluminium. Inclusief laserlassen als vierde optie."
+  title: 'TIG of MIG lassen: welk proces past bij uw materiaal?'
+  description: >-
+    TIG, MIG of MAG lassen: het verschil en wanneer welk proces past bij staal,
+    RVS en aluminium. Inclusief laserlassen als vierde optie.
