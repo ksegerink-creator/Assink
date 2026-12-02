@@ -59,6 +59,7 @@ function antwoord(
   bericht: string,
   terug: string,
   taal = "nl",
+  meetbaar = true,
 ) {
   const wilJson = (request.headers.get("accept") ?? "").includes("application/json");
   if (wilJson) {
@@ -70,7 +71,18 @@ function antwoord(
   // Zonder JavaScript: doorsturen naar de bedanktpagina in de juiste taal, of
   // terug naar het formulier met de foutmelding erbij.
   const prefix = taal === "nl" ? "" : `/${taal}`;
-  const url = ok ? `${prefix}/bedankt/` : `${prefix}${terug}?fout=${encodeURIComponent(bericht)}`;
+  // Welk formulier het was, leiden we af uit de terugweg — dat scheelt het
+  // doorgeven van een extra parameter op vijftien plekken. De bedanktpagina
+  // leest dit uit om het GA4-event met de juiste form_name te sturen. Alleen
+  // voor deze route zonder JavaScript; met JavaScript meldt het formulier zich
+  // zelf en komt de bezoeker hier nooit.
+  const SOORT_UIT_TERUG: Record<string, string> = {
+    "/offerte/": "offerte",
+    "/": "hero",
+    "/contact/": "contact",
+  };
+  const van = meetbaar ? `?van=${SOORT_UIT_TERUG[terug] ?? "contact"}` : "";
+  const url = ok ? `${prefix}/bedankt/${van}` : `${prefix}${terug}?fout=${encodeURIComponent(bericht)}`;
   return new Response(null, { status: 303, headers: { location: url } });
 }
 
@@ -91,14 +103,17 @@ export const POST: APIRoute = async ({ request }) => {
   // 1. Honeypot: een veld dat voor mensen verborgen is. Ingevuld = bot.
   if (veld("website")) {
     // Stil "gelukt" teruggeven: een bot hoeft niet te weten dat hij is gezien.
-    return antwoord(request, 200, true, "Verzonden.", terug, taal);
+    // Wel met meetbaar=false, anders zou een bot zonder JavaScript via de
+    // bedanktpagina als aanvraag in GA4 belanden.
+    return antwoord(request, 200, true, "Verzonden.", terug, taal, false);
   }
   // 2. Tijdslot: JavaScript zet bij het laden een tijdstempel. Binnen twee
   //    seconden invullen doet geen mens. Zonder JS ontbreekt het veld en slaan
   //    we deze controle over, zodat het formulier bruikbaar blijft.
   const ts = Number(veld("ts"));
   if (ts && Date.now() - ts < 2000) {
-    return antwoord(request, 200, true, "Verzonden.", terug, taal);
+    // Ook stil "gelukt", en ook niet meetellen in GA4.
+    return antwoord(request, 200, true, "Verzonden.", terug, taal, false);
   }
 
   // ── Validatie ─────────────────────────────────────────────────────────────

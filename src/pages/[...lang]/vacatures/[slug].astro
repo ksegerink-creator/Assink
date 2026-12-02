@@ -103,7 +103,7 @@ const vacImage = await kiesFoto(v.foto, v.fotoBank) ?? imageFor(VAC_IMG[v.slug] 
     <div class="vd-acts">
       {v.sollicitatieLink
         ? <a class="btn" href={v.sollicitatieLink} rel="noopener">{t(locale, "vacancyApplyLink")}</a>
-        : <a class="btn" href={mailHref}>{t(locale, "vacancyApplyMail")}</a>}
+        : <a class="btn" href={mailHref} data-sollicitatie={v.slug}>{t(locale, "vacancyApplyMail")}</a>}
       <a class="btn ghost" href={CONTACT.telHref}>{t(locale, "callVerb")} {CONTACT.tel}</a>
     </div>
   </SplitHero>
@@ -150,7 +150,7 @@ const vacImage = await kiesFoto(v.foto, v.fotoBank) ?? imageFor(VAC_IMG[v.slug] 
       <div class="acts">
         {v.sollicitatieLink
           ? <a class="btn" href={v.sollicitatieLink} rel="noopener">{t(locale, "vacancyApplyLink")}</a>
-          : <a class="btn" href={mailHref}>{t(locale, "vacancyMailUs")}</a>}
+          : <a class="btn" href={mailHref} data-sollicitatie={v.slug}>{t(locale, "vacancyMailUs")}</a>}
         <a class="btn ghost" href={nav("contact")}>{t(locale, "contact")}</a>
       </div>
     </div>
@@ -169,3 +169,18 @@ const vacImage = await kiesFoto(v.foto, v.fotoBank) ?? imageFor(VAC_IMG[v.slug] 
   .acts { display: flex; flex-wrap: wrap; gap: 12px; }
   @media (max-width: 820px) { .vd-hero .grid2 { grid-template-columns: 1fr; } }
 </style>
+
+<script>
+  import { meldSollicitatie } from "@utils/analytics";
+
+  /**
+   * Solliciteren gaat via een mailto:-link, niet via een formulier. We meten
+   * dus de klik, en bewust niet als `generate_lead`: een sollicitant is geen
+   * offerteaanvraag. Er staan twee knoppen op de pagina (boven en onderaan);
+   * `meldSollicitatie` vuurt hoogstens één keer per pagina-lading, dus wie
+   * beide knoppen aanraakt telt één keer.
+   */
+  document.querySelectorAll<HTMLAnchorElement>("a[data-sollicitatie]").forEach((knop) => {
+    knop.addEventListener("click", () => meldSollicitatie(knop.dataset.sollicitatie ?? ""));
+  });
+</script>

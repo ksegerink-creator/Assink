@@ -36,6 +36,34 @@ const nav = (slug: string) => localizePath(slug, locale);
   </section>
 </PageLayout>
 
+<script>
+  import { meldAanvraag } from "@utils/analytics";
+
+  /**
+   * Deze pagina wordt alleen bereikt door een bezoeker zónder JavaScript: de
+   * server stuurt die na een geslaagde verzending hierheen. Met JavaScript
+   * blijft de bezoeker op het formulier staan en meldt dat zichzelf, dus
+   * dubbeltellen kan niet.
+   *
+   * De `?van=`-parameter zet de server erbij en zegt welk formulier het was.
+   * Zonder die parameter meten we niets: dan is dit een bookmark, een
+   * terugknop of iemand die het adres intikt, en dat is geen aanvraag.
+   * `sessionStorage` vangt de terugknop af binnen dezelfde sessie.
+   */
+  const van = new URLSearchParams(location.search).get("van");
+  if (van && /^(hero|contact|offerte)$/.test(van)) {
+    const sleutel = `lead:${van}:${location.search}`;
+    let alGeteld = false;
+    try {
+      alGeteld = sessionStorage.getItem(sleutel) === "1";
+      sessionStorage.setItem(sleutel, "1");
+    } catch {
+      // Privémodus of geblokkeerde opslag: dan maar zonder die extra zekering.
+    }
+    if (!alGeteld) meldAanvraag(van);
+  }
+</script>
+
 <style>
   .dank { padding-block: clamp(48px, 9vw, 120px); }
   .dank__inner { max-width: 34em; }

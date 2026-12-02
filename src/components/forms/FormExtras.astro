@@ -126,6 +126,8 @@ const captcha = process.env.BUILD_TARGET === "apache";
 </style>
 
 <script>
+  import { meldAanvraag } from "@utils/analytics";
+
   /**
    * Progressieve verbetering. Zonder JavaScript post het formulier gewoon naar
    * /api/aanvraag en stuurt de server door naar de bedanktpagina. Met
@@ -249,6 +251,13 @@ const captcha = process.env.BUILD_TARGET === "apache";
         const data = await res.json().catch(() => ({ ok: false, bericht: "" }));
 
         if (res.ok && data.ok) {
+          // Pas hier meten, niet bij de klik: de server heeft de aanvraag nu
+          // aangenomen. Een afgewezen verzending (spamfilter, ontbrekend veld,
+          // te groot bestand) telt dus niet mee. `meldAanvraag` vuurt hoogstens
+          // één keer per formulier per pagina-lading.
+          const soort = form.querySelector<HTMLInputElement>('input[name="soort"]')?.value || "contact";
+          meldAanvraag(soort);
+
           // Inhoud van het formulier vervangen door de bevestiging — niet het
           // <form>-element zelf. Dat element draagt op sommige pagina's de
           // kaartopmaak (achtergrond, rand, schaduw, padding), bijvoorbeeld
