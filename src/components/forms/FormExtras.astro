@@ -140,6 +140,19 @@ const captcha = process.env.BUILD_TARGET === "apache";
       : lang.startsWith("en")
         ? "Running security check…"
         : "Beveiligingscontrole loopt…",
+    // Deze twee stonden alleen in het Nederlands in de code. Een Engelse of
+    // Duitse bezoeker kreeg bij een mislukte verzending dus een Nederlandse
+    // melding te zien — precies op het moment dat het misgaat.
+    mislukt: lang.startsWith("de")
+      ? "Das Senden ist fehlgeschlagen."
+      : lang.startsWith("en")
+        ? "Sending failed."
+        : "Het verzenden lukte niet.",
+    offline: lang.startsWith("de")
+      ? "Keine Verbindung. Bitte erneut versuchen oder rufen Sie uns an."
+      : lang.startsWith("en")
+        ? "No connection. Please try again or give us a call."
+        : "Geen verbinding. Probeer het opnieuw of bel ons.",
   };
 
   /**
@@ -254,14 +267,14 @@ const captcha = process.env.BUILD_TARGET === "apache";
 
         if (status) {
           status.setAttribute("data-fout", "");
-          status.textContent = data.bericht || "Het verzenden lukte niet.";
+          status.textContent = data.bericht || TEKST.mislukt;
         }
         // Een Turnstile-token is maar één keer bruikbaar.
         if (widget) widget.api.reset(widget.id);
       } catch {
         if (status) {
           status.setAttribute("data-fout", "");
-          status.textContent = "Geen verbinding. Probeer het opnieuw of bel ons.";
+          status.textContent = TEKST.offline;
         }
       } finally {
         if (knop) knop.disabled = false;

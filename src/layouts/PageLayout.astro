@@ -40,7 +40,16 @@ const {
 
 const locale: Locale = toLocale(Astro.currentLocale);
 const site = Astro.site ?? new URL(SITE.url);
-const fullTitle = `${title} — ${SITE.name}`;
+// Achter elke paginatitel komt de bedrijfsnaam — maar alleen als de titel
+// daarmee onder de 60 tekens blijft. Google kapt een langere titel af, en wat
+// er dan afvalt is juist dat achtervoegsel: de bezoeker ziet "… — Assink &"
+// met een afbreekteken. Dat is lelijker dan helemaal geen naam, en de naam
+// staat toch al in het domein eronder. Raakt dit een pagina, dan is de titel
+// zelf al beschrijvend genoeg; nu betreft het de kennisbankartikelen.
+const MAX_TITEL = 60;
+const achtervoegsel = ` — ${SITE.name}`;
+const fullTitle =
+  title.length + achtervoegsel.length <= MAX_TITEL ? `${title}${achtervoegsel}` : title;
 
 // Breadcrumb structured data (home + trail).
 const bc =

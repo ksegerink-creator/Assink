@@ -1,5 +1,5 @@
 # Alle pagina's uit de sitemap van de Apache-build
-# Gegenereerd met: node scripts/url-lijst.mjs --build (2026-11-30)
+# Gegenereerd met: node scripts/url-lijst.mjs --build (2026-12-02)
 # Redirects van oude URL's staan niet hier maar in src/data/redirects.ts;
 # scripts/check-apache.mjs controleert die apart.
 /
@@ -110,6 +110,7 @@
 /kennisbank/rvs-frame-laten-maken-wat-de-werkvoorbereider-van-u-nodig-heeft/
 /kennisbank/rvs-plaatwerk-voor-medische-apparatuur-waar-let-je-op/
 /kennisbank/tekening-aanleveren-voor-plaatwerk-wat-moet-erop-staan/
+/kennisbank/tig-mig-of-mag-lassen-welk-lasproces-past-bij-welk-materiaal/
 /kennisbank/verspaning-uitbesteden-wat-wij-zelf-doen-en-wat-de-partner-doet/
 /kennisbank/waarom-rvs-passiveren-na-het-lassen/
 /kennisbank/wat-maakt-een-buislaser-uniek/

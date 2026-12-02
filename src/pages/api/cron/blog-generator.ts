@@ -123,7 +123,7 @@ const ARTICLE_TOOL = {
           required: ["vraag", "antwoord"],
         },
       },
-      seoTitle: { type: "string", description: "Max. ~60 tekens. Bevat NIET de bedrijfsnaam — die wordt door de site automatisch achter elke titel geplakt." },
+      seoTitle: { type: "string", description: "Max. 55 tekens, kort en concreet. Bevat NIET de bedrijfsnaam: de site plakt die er zelf achter, maar alleen als de titel dan onder de 60 tekens blijft." },
       seoDescription: { type: "string", description: "Max. ~155 tekens." },
     },
     required: ["title", "intro", "secties", "faq", "seoTitle", "seoDescription"],
