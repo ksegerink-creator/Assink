@@ -334,3 +334,52 @@ livegang moeten ze kloppen. Gevolg: als je nú een preview-link in LinkedIn of
 WhatsApp plakt, ziet die geen afbeelding — het domein wijst nog naar de oude
 site. Na livegang werkt het direct. Wil je het eerder controleren, gebruik dan
 de LinkedIn Post Inspector op de definitieve URL zodra het domein is omgezet.
+
+## Meting formulieren
+
+De site stuurt zelf drie events naar GA4. Dat moet, want de verbeterde meting
+van GA4 telt een `form_submit` alleen als de verzending níét is afgebroken, en
+onze formulieren roepen `preventDefault()` aan om de bezoeker op de pagina te
+houden. `form_start` vuurde wel, `form_submit` niet — vandaar dat GA4 sinds de
+livegang van de nieuwe site nul formulieren telde terwijl de aanvragen gewoon
+binnenkwamen.
+
+| event | wanneer | parameters |
+| --- | --- | --- |
+| `generate_lead` | de server heeft een aanvraag aangenomen (`res.ok && data.ok`) | `form_name`: `hero`, `contact` of `offerte` |
+| `job_application` | klik op een sollicitatieknop (een `mailto:`-link) | `form_name`: `vacature`, `job_slug`: de vacature |
+
+Beide krijgen er `page_location` en `page_title` bij, gemeten op het moment van
+het event zelf en niet op dat van de laatste pageview.
+
+**Waar het vandaan komt**
+
+- `src/utils/analytics.ts` — de enige plek die `gtag` aanroept. Bestaat `gtag`
+  niet (preview, dev, een blokkeerder), dan doet de functie niets en gaat de
+  pagina gewoon door.
+- `src/components/forms/FormExtras.astro` — meldt de aanvraag nadat de server
+  heeft bevestigd. Een afgewezen verzending (spamfilter, ontbrekend veld, te
+  groot bestand) telt dus niet mee.
+- `src/pages/[...lang]/bedankt.astro` — alleen voor bezoekers zónder
+  JavaScript. Die worden door de server naar `/bedankt/?van=<soort>` gestuurd
+  en de pagina meldt het daar. Met JavaScript komt niemand op die pagina, dus
+  dubbeltellen kan niet.
+- `src/pages/[...lang]/vacatures/[slug].astro` — de twee sollicitatieknoppen.
+
+**Niet dubbel tellen.** `analytics.ts` houdt per pagina-lading bij wat er al
+gemeld is: dubbelklikken, of allebei de sollicitatieknoppen aanraken, levert
+één event. De bedanktpagina heeft daarbovenop een `sessionStorage`-zekering,
+zodat F5 of de terugknop niets extra's telt. Een `/bedankt/` zonder
+`?van=`-parameter (bookmark, ingetikt adres) meldt helemaal niets.
+
+**Spam telt niet mee.** Loopt een inzending vast op de honeypot of op het
+tijdslot, dan krijgt de bot wel een "gelukt"-antwoord, maar zonder de
+`?van=`-parameter — zo'n inzending kan dus nooit als aanvraag in GA4 belanden.
+
+**Toestemming.** De site heeft geen cookiebanner en geen consent mode. Komt die
+er, dan hoeft aan deze code niets te veranderen: `gtag` houdt de gegevens dan
+zelf tegen tot er toestemming is, of de tag wordt niet geladen en dan doet
+`analytics.ts` niets. Deze opzet omzeilt dus nooit een banner.
+
+**In GA4 zelf** moeten twee dingen eenmalig gezet worden: `generate_lead` als
+key event, en `form_name` als custom dimension (scope: event).
