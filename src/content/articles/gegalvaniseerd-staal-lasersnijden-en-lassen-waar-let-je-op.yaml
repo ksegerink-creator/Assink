@@ -1,0 +1,85 @@
+title: "Gegalvaniseerd staal lasersnijden en lassen: waar let je op?"
+slug: gegalvaniseerd-staal-lasersnijden-en-lassen-waar-let-je-op
+date: "2026-12-07"
+intro: Gegalvaniseerd staal combineert de sterkte van staal met een zinklaag die
+  corrosie tegengaat. Bij lasersnijden en lassen reageert die zinklaag echter
+  anders dan het onderliggende staal, wat gevolgen heeft voor de snede, de
+  lasverbinding en de afwerking. Voor een inkoper is het daarom belangrijk om
+  vooraf aan te geven of een onderdeel na het snijden nog gelast of gecoat
+  wordt, zodat de juiste bewerkingsvolgorde wordt gekozen.
+secties:
+  - kop: Wat gebeurt er met de zinklaag bij lasersnijden?
+    alineas:
+      - Bij het lasersnijden van gegalvaniseerd staal verdampt de zinklaag
+        lokaal in en direct rond de snijlijn door de hitte van het proces. Dat
+        is op zichzelf geen probleem voor de maatvoering of de snijkwaliteit,
+        maar het betekent wel dat de snijkant zelf na het snijden geen zinklaag
+        meer heeft. Rond de snede ontstaat vaak een smalle zone waar de coating
+        is aangetast of verkleurd.
+      - Op de Trumpf TruLaser 3040 snijden wij gegalvaniseerd staal in diktes
+        van 0,5 tot 10 mm. Deze machine is uitgerust met een 4 kW fiberlaser,
+        waarmee naast gegalvaniseerd staal ook staal, RVS en aluminium worden
+        gesneden.
+  - kop: Wat betekent dit voor lassen?
+    alineas:
+      - Bij het lassen van gegalvaniseerd staal verbrandt de zinklaag in de
+        directe omgeving van de lasnaad. Dit geeft rook en kan, afhankelijk van
+        de laspositie en het lasproces, invloed hebben op de laskwaliteit als er
+        niet goed mee wordt omgegaan. Voor staal gebruiken wij in huis het
+        MAG-proces, waarbij met actief gas wordt gelast; daarnaast zetten wij
+        TIG, MIG en laserlassen in, afhankelijk van materiaal en toepassing.
+        Meer over de keuze tussen deze processen leest u in <a
+        href="/kennisbank/tig-mig-of-mag-lassen-welk-lasproces-past-bij-welk-materiaal/">ons
+        artikel over TIG, MIG of MAG lassen</a>.
+      - Rond een lasnaad in gegalvaniseerd staal is de zinklaag altijd lokaal
+        beschadigd of verdwenen. Dat betekent dat deze zone na het lassen geen
+        bescherming meer biedt tegen corrosie, tenzij er een vervolgstap volgt
+        zoals coaten of een lokale reparatie van de zinklaag.
+  - kop: Waarom de volgorde van bewerkingen vooraf vastligt
+    alineas:
+      - Of een onderdeel na het snijden nog gelast of gecoat wordt, bepaalt in
+        belangrijke mate hoe het snijproces en de nabewerking worden ingericht.
+        Als een deel na het lasersnijden direct gecoat wordt zonder las, kan de
+        aangetaste zone rond de snijkant in die coatingstap worden meegenomen.
+        Moet het onderdeel eerst gelast worden, dan is het zinvol om te weten
+        waar de las komt, zodat daar rekening mee gehouden kan worden in de
+        planning van de werkvoorbereiding.
+      - Voor een inkoper of werkvoorbereider is het daarom van belang om bij de
+        aanvraag al aan te geven of een onderdeel na het snijden nog een
+        lasbewerking of een coating ondergaat. Zonder die informatie bestaat het
+        risico dat de volgorde van bewerkingen niet optimaal aansluit op de
+        uiteindelijke toepassing van het onderdeel.
+  - kop: Gegalvaniseerd staal binnen het bredere aanbod
+    alineas:
+      - Gegalvaniseerd staal is een van de materialen die wij op de Trumpf
+        TruLaser 3040 verwerken, naast staal, RVS en aluminium. Voor onderdelen
+        in gewoon staal, inclusief lassen met MAG, verwijzen wij naar <a
+        href="/plaatwerk/staal/">onze pagina over plaatwerk in staal</a>.
+      - Wilt u een onderdeel in gegalvaniseerd staal laten snijden en eventueel
+        lassen, geef dan in de aanvraag aan wat de vervolgstappen zijn. Wij
+        vragen hiervoor een PDF-tekening en een 3D STEP-bestand, zodat de juiste
+        bewerkingsvolgorde vastgesteld kan worden.
+faq:
+  - vraag: Kan de zinklaag na het lassen hersteld worden?
+    antwoord: Bij het lassen verbrandt de zinklaag lokaal rond de lasnaad. Of en hoe
+      deze zone na het lassen behandeld wordt, hangt af van de toepassing en
+      wordt per project bepaald. Geef daarom bij de aanvraag aan of het
+      onderdeel na het lassen nog gecoat wordt.
+  - vraag: Tot welke dikte kunnen jullie gegalvaniseerd staal lasersnijden?
+    antwoord: Op de Trumpf TruLaser 3040 snijden wij gegalvaniseerd staal in diktes
+      van 0,5 tot 10 mm.
+  - vraag: Waarom is het belangrijk om vooraf aan te geven of een onderdeel gelast
+      wordt?
+    antwoord: Lassen beschadigt de zinklaag rond de naad, wat gevolgen heeft voor de
+      nabewerking en eventuele coating. Door dit vooraf aan te geven, kan de
+      werkvoorbereiding de bewerkingsvolgorde hierop afstemmen.
+  - vraag: Kan gegalvaniseerd staal ook gecoat worden na het lasersnijden?
+    antwoord: Ja, dat is mogelijk. Geef bij de aanvraag aan of het onderdeel na het
+      snijden gecoat wordt, zodat de snijkant en eventuele aangetaste zones
+      hierin meegenomen kunnen worden.
+gepubliceerd: false
+seo:
+  title: "Gegalvaniseerd staal lasersnijden: waar let je op?"
+  description: Wat gebeurt er met de zinklaag bij gegalvaniseerd staal
+    lasersnijden en lassen? Gevolgen voor nabewerking en coating, diktes tot 10
+    mm.
