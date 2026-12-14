@@ -1,46 +1,54 @@
-title: "Precisieplaatwerk voor de semiconindustrie: afwerking en maatvoering"
+title: 'Precisieplaatwerk voor de semiconindustrie: afwerking en maatvoering'
 slug: precisieplaatwerk-voor-de-semiconindustrie-afwerking-en-maatvoering
-date: "2026-12-14"
-intro: "Equipment voor de semiconindustrie stelt andere eisen aan plaatwerk dan
+date: '2026-12-14'
+intro: >-
+  Equipment voor de semiconindustrie stelt andere eisen aan plaatwerk dan
   gemiddelde industriële toepassingen. Frames, afschermpanelen, montageplaten en
   behuizingen moeten niet alleen functioneel zijn, maar ook maatvast en
   gelijkmatig afgewerkt, omdat onderdelen vaak op elkaar aansluiten of in nauwe
   omgevingen worden gemonteerd. Dit artikel gaat in op wat er meespeelt bij
   plaatwerk semicon: welke afwerkingen beschikbaar zijn, waarom maatvoering
   volgens ISO 2768 relevant is, en wat wij wel en niet doen in het traject rond
-  assemblage."
+  assemblage.
 secties:
   - kop: Waarom afwerking en maatvastheid tellen bij semicon-plaatwerk
     alineas:
-      - "In semicon-equipment zitten plaatwerkonderdelen vaak dicht op elkaar:
+      - >-
+        In semicon-equipment zitten plaatwerkonderdelen vaak dicht op elkaar:
         panelen sluiten aan op frames, montageplaten moeten precies passen op
         onderliggende constructies, en behuizingen worden afgesloten met deuren
         of kleppen die exact moeten uitlijnen. Een onregelmatige afwerking of
-        maatafwijking valt dan direct op, zowel visueel als functioneel."
-      - "Daarnaast spelen esthetische eisen een rol. Panelen die zichtbaar zijn
+        maatafwijking valt dan direct op, zowel visueel als functioneel.
+      - >-
+        Daarnaast spelen esthetische eisen een rol. Panelen die zichtbaar zijn
         in een cleanroom-omgeving of in de nabijheid daarvan moeten een
         consistent oppervlak hebben: geen zichtbare lasnaden met wisselende
         kleur, geen ongelijke slijpsporen, geen roestvorming door onvoldoende
         nabehandeling van RVS. Dat is geen kwestie van uiterlijk alleen, maar
-        ook van reinigbaarheid en corrosiebestendigheid op lange termijn."
+        ook van reinigbaarheid en corrosiebestendigheid op lange termijn.
+    lijst: []
   - kop: Afwerkingen voor semicon-toepassingen
     alineas:
-      - Voor onderdelen die in of rond semicon-equipment worden toegepast, zijn
+      - >-
+        Voor onderdelen die in of rond semicon-equipment worden toegepast, zijn
         verschillende afwerkingen mogelijk, afhankelijk van de functie en
         zichtbaarheid van het onderdeel.
-      - Geslepen RVS met een consistente korrel wordt toegepast wanneer een
+      - >-
+        Geslepen RVS met een consistente korrel wordt toegepast wanneer een
         gelijkmatig, visueel homogeen oppervlak nodig is, bijvoorbeeld bij
         zichtbare panelen. De korrel loopt dan over het hele oppervlak in
         dezelfde richting en dichtheid door, zodat lasnaden en andere
         bewerkingen niet als aparte zones opvallen.
-      - Glasparelstralen is een andere veelgebruikte afwerking voor RVS en
+      - >-
+        Glasparelstralen is een andere veelgebruikte afwerking voor RVS en
         aluminium. Hiermee verwijderen we aanloopkleuren en
         oppervlakteverontreiniging, en krijgt het materiaal een gelijkmatige,
         matte uitstraling. Wanneer dit voor uw toepassing de juiste keuze is,
         leest u in <a
         href="/kennisbank/glasparelstralen-van-rvs-en-aluminium-wanneer-kies-je-ervoor/">ons
         artikel over glasparelstralen van RVS en aluminium</a>.
-      - Bij gelaste RVS-onderdelen passiveren wij na het lassen. Stralen haalt
+      - >-
+        Bij gelaste RVS-onderdelen passiveren wij na het lassen. Stralen haalt
         verontreiniging en aanloopkleuren weg, maar passiveren is de stap die de
         beschermende oxidelaag herstelt die tijdens het lassen is aangetast. Bij
         RVS-constructies voor semicon-equipment, waar corrosiebestendigheid en
@@ -48,55 +56,68 @@ secties:
         uitleg hierover staat in <a
         href="/kennisbank/waarom-rvs-passiveren-na-het-lassen/">ons artikel over
         passiveren van RVS</a>.
-  - kop: "Maatvoering: kanten volgens ISO 2768"
+    lijst: []
+  - kop: 'Maatvoering: kanten volgens ISO 2768'
     alineas:
-      - Bij het kanten van plaatwerk houden wij ISO 2768 aan als uitgangspunt
+      - >-
+        Bij het kanten van plaatwerk houden wij ISO 2768 aan als uitgangspunt
         voor maattoleranties. Dat betekent dat de maatvastheid van een onderdeel
         samenhangt met de gekozen toleranceklasse en de geometrie van het
         product, en niet met een vaste waarde die voor elk onderdeel hetzelfde
         is. Voor equipmentbouwers die werken met nauw sluitende frames of
         panelen is het dan ook van belang om in overleg te bepalen welke
         toleranceklasse past bij de toepassing.
-      - Voor semicon-onderdelen met veel aansluitende vlakken of herhaalde
+      - >-
+        Voor semicon-onderdelen met veel aansluitende vlakken of herhaalde
         plaatsing in een groter geheel, raden wij aan dit in een vroeg stadium
         af te stemmen met de werkvoorbereiding, zodat de juiste klasse al in de
         tekening wordt vastgelegd.
+    lijst: []
   - kop: Wat wij aanleveren en wat niet
     alineas:
-      - Voor een aanvraag voor semicon-plaatwerk werken wij met een PDF-tekening
+      - >-
+        Voor een aanvraag voor semicon-plaatwerk werken wij met een PDF-tekening
         en een 3D STEP-bestand. Op basis daarvan kunnen wij zowel het maakproces
         als de gevraagde afwerking goed beoordelen en offreren. Wat er precies
         op de tekening moet staan, leest u in <a
         href="/kennisbank/tekening-aanleveren-voor-plaatwerk-wat-moet-erop-staan/">ons
         artikel over het aanleveren van een tekening</a>.
-      - "Een punt om vooraf duidelijk te hebben: wij voeren geen assemblage uit
+      - >-
+        Een punt om vooraf duidelijk te hebben: wij voeren geen assemblage uit
         in een cleanroom-omgeving. Onze productie en assemblage vinden plaats in
         onze reguliere werkplaats in Hengelo. Voor onderdelen die uiteindelijk
         in een cleanroom worden gemonteerd, leveren wij het plaatwerk in de
         afgesproken afwerking en reinheid aan, maar de daadwerkelijke
         cleanroom-assemblage ligt bij de klant of een gespecialiseerde partij
-        daarin."
+        daarin.
+    lijst: []
 faq:
   - vraag: Werken jullie met vaste maattoleranties voor semicon-plaatwerk?
-    antwoord: Wij hanteren ISO 2768 als uitgangspunt bij het kanten. De
-      toleranceklasse wordt per project bepaald in overleg, afhankelijk van de
-      geometrie en de eisen van de toepassing.
+    antwoord: >-
+      Wij hanteren ISO 2768 als uitgangspunt bij het kanten. De toleranceklasse
+      wordt per project bepaald in overleg, afhankelijk van de geometrie en de
+      eisen van de toepassing.
   - vraag: Kunnen jullie assemblage in een cleanroom verzorgen?
-    antwoord: Nee, assemblage in een cleanroom-omgeving doen wij niet. Wij
-      produceren en assembleren in onze reguliere werkplaats in Hengelo en
-      leveren het plaatwerk in de afgesproken afwerking aan.
-  - vraag: Welke afwerking is geschikt voor zichtbare RVS-panelen in
+    antwoord: >-
+      Nee, assemblage in een cleanroom-omgeving doen wij niet. Wij produceren en
+      assembleren in onze reguliere werkplaats in Hengelo en leveren het
+      plaatwerk in de afgesproken afwerking aan.
+  - vraag: >-
+      Welke afwerking is geschikt voor zichtbare RVS-panelen in
       semicon-equipment?
-    antwoord: Voor zichtbare panelen wordt vaak gekozen voor geslepen RVS met een
+    antwoord: >-
+      Voor zichtbare panelen wordt vaak gekozen voor geslepen RVS met een
       consistente korrel, eventueel in combinatie met glasparelstralen. Bij
       gelaste onderdelen volgt daarna altijd passivering.
   - vraag: Wat hebben jullie nodig om een offerte te maken voor semicon-plaatwerk?
-    antwoord: Wij werken met een PDF-tekening en een 3D STEP-bestand. Op basis
-      daarvan kunnen wij het maakproces, de maatvoering en de gewenste afwerking
+    antwoord: >-
+      Wij werken met een PDF-tekening en een 3D STEP-bestand. Op basis daarvan
+      kunnen wij het maakproces, de maatvoering en de gewenste afwerking
       beoordelen.
-gepubliceerd: false
+gepubliceerd: true
+diensten: []
 seo:
-  title: "Plaatwerk semicon: afwerking en maatvoering"
-  description: "Precisieplaatwerk voor semicon: geslepen RVS, glasparelstralen,
-    passiveren en kanten volgens ISO 2768. Lees hoe wij maatvastheid en
-    afwerking borgen."
+  title: 'Plaatwerk semicon: afwerking en maatvoering'
+  description: >-
+    Precisieplaatwerk voor semicon: geslepen RVS, glasparelstralen, passiveren
+    en kanten volgens ISO 2768. Lees hoe wij maatvastheid en afwerking borgen.
