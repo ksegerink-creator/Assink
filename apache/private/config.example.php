@@ -52,4 +52,17 @@ return [
     // bezoekers-IP in een header zet, bv. 'HTTP_CF_CONNECTING_IP' bij
     // Cloudflare. Leeg = REMOTE_ADDR.
     'client_ip_header' => '',
+
+    // HARMAX Portaal: leest de opgeslagen aanvragen als leads via
+    // /_form/leads.php (alleen lezen, alleen met deze gebruiker en dit
+    // wachtwoord via Basic-inlog). Werkt alleen met de database hierboven.
+    // Leeg wachtwoord = het adres staat uit. Wachtwoord: minstens 32 willekeurige
+    // tekens; hetzelfde wachtwoord staat in de wachtwoordkluis en op de server
+    // van het portaal. 'ips' (optioneel, komma-gescheiden) beperkt de toegang
+    // tot die IP-adressen.
+    'portaal' => [
+        'gebruiker' => 'portaal-leads',
+        'wachtwoord' => '',
+        'ips' => '',
+    ],
 ];

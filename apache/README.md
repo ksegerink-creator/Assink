@@ -99,6 +99,8 @@ uitvoeren in phpMyAdmin.
 Een aanvraag wordt opgeslagen vóórdat de mail vertrekt. Valt de mail uit, dan
 staat de aanvraag er met `verzonden = 0`.
 
+**Aanvragen als lead in het HARMAX Portaal:** met een database leest het HARMAX Portaal de opgeslagen aanvragen elke ochtend als lead via `https://assinkschipholt.nl/_form/leads.php` (alleen lezen). Zet daarvoor in `config.php` onder `portaal` een wachtwoord van minstens 32 willekeurige tekens; zonder wachtwoord geeft het adres 404. Het portaal krijgt alleen de velden van het formulier, niet de bijlagen zelf (alleen namen en groottes), het IP-adres of verzendfouten. Komt de header `Authorization` niet aan, controleer dan of `_form/.htaccess` met `CGIPassAuth On` is geüpload.
+
 **Privacy:** de privacyverklaring noemt nu alleen verwerking via de mail. Laat
 die aanvullen voor de database (wat, waarom, hoe lang). Er is nog geen
 automatische opschoning; die kan erbij zodra de bewaartermijn bekend is.
