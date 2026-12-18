@@ -192,6 +192,14 @@ const vacancies = defineCollection({
       .union([z.string(), z.date()])
       .transform((d) => (d instanceof Date ? d.toISOString().slice(0, 10) : d))
       .optional(),
+    // Tot wanneer de vacature geldig is (JJJJ-MM-DD). Leeg → 90 dagen na de
+    // plaatsingsdatum, zie src/utils/vacature.ts. Ligt de datum in het
+    // verleden, dan verdwijnt de vacature uit het overzicht en vervalt de
+    // JobPosting-data; de pagina zelf blijft bereikbaar met een melding.
+    validThrough: z
+      .union([z.string(), z.date()])
+      .transform((d) => (d instanceof Date ? d.toISOString().slice(0, 10) : d))
+      .optional(),
     foto: z.string().optional(),
     fotoBank: z.string().optional(),
     photo,
