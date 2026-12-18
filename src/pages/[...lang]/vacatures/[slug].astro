@@ -34,7 +34,15 @@ const locale = toLocale(Astro.params.lang);
 const v = localizeEntry(entry.data, locale);
 const nav = (slug: string) => localizePath(slug, locale);
 const site = Astro.site ?? new URL(SITE.url);
+/**
+ * Twee manieren waarop een vacature dicht gaat: met de hand (het vinkje
+ * "Openstaand" uit) of doordat een ingevulde einddatum verstreken is. Een
+ * doorlopende vacature verloopt nooit vanzelf. Beide gevallen zien er voor de
+ * bezoeker hetzelfde uit: melding op de pagina, geen JobPosting-data, en weg
+ * uit het overzicht.
+ */
 const verlopen = isVerlopen(v);
+const gesloten = !v.open || verlopen;
 const geldigTotDatum = geldigTot(v);
 /**
  * De einddatum hoort ook zichtbaar op de pagina te staan, niet alleen in de
@@ -44,7 +52,7 @@ const geldigTotDatum = geldigTot(v);
  */
 const TAALCODE = { nl: "nl-NL", en: "en-GB", de: "de-DE" } as const;
 const geldigTotTekst =
-  !verlopen && geldigTotDatum
+  !gesloten && geldigTotDatum
     ? new Date(`${geldigTotDatum}T12:00:00Z`).toLocaleDateString(TAALCODE[locale], {
         day: "numeric",
         month: "long",
@@ -93,7 +101,7 @@ const beschrijving = vacatureBeschrijving({
 // Solliciteren gaat via e-mail of via een andere site; op de pagina zelf staat
 // geen formulier. directApply hoort er dan niet in.
 const directSolliciteren = false;
-const jsonld = verlopen || !v.geplaatst
+const jsonld = gesloten || !v.geplaatst
   ? []
   : [
       jobPostingJsonLd(site, {
@@ -131,7 +139,7 @@ const vacImage = await kiesFoto(v.foto, v.fotoBank) ?? imageFor(VAC_IMG[v.slug] 
     placeholder={`Foto benodigd — ${v.photo.subject}`}
   >
     <div class="badges">
-      {verlopen && <span class="badge badge--uit">{t(locale, "vacancyClosed")}</span>}
+      {gesloten && <span class="badge badge--uit">{t(locale, "vacancyClosed")}</span>}
       <span class="badge"><b>◆</b> {v.employmentType}</span>
       {v.hours && <span class="badge">{v.hours}</span>}
       {v.education && <span class="badge">{v.education}</span>}
@@ -139,10 +147,9 @@ const vacImage = await kiesFoto(v.foto, v.fotoBank) ?? imageFor(VAC_IMG[v.slug] 
       {geldigTotTekst && (
         <span class="badge">{t(locale, "vacancyApplyBefore")} {geldigTotTekst}</span>
       )}
-      {!v.open && <span class="badge">{t(locale, "vacancyClosed")}</span>}
     </div>
     <div class="vd-acts">
-      {verlopen ? (
+      {gesloten ? (
         <a class="btn" href={nav("vacatures")}>{t(locale, "vacancyExpiredLink")}</a>
       ) : v.sollicitatieLink ? (
         <a class="btn" href={v.sollicitatieLink} rel="noopener">{t(locale, "vacancyApplyLink")}</a>
@@ -153,7 +160,7 @@ const vacImage = await kiesFoto(v.foto, v.fotoBank) ?? imageFor(VAC_IMG[v.slug] 
     </div>
   </SplitHero>
 
-  {verlopen && (
+  {gesloten && (
     <section class="sec tight">
       <div class="wrap">
         <div class="vd-dicht">
@@ -201,7 +208,7 @@ const vacImage = await kiesFoto(v.foto, v.fotoBank) ?? imageFor(VAC_IMG[v.slug] 
     </section>
   )}
 
-  {!verlopen && (
+  {!gesloten && (
   <section class="sec band">
     <div class="wrap cta-band rv">
       <div>

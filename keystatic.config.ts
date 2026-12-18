@@ -992,10 +992,16 @@ export default config({
           label: "Geplaatst op",
           description: "Echte plaatsingsdatum. Google for Jobs toont die, en rekent vanaf hier de houdbaarheid.",
         }),
+        doorlopend: fields.checkbox({
+          label: "Doorlopende vacature",
+          description:
+            "Aan: de vacature blijft openstaan tot u hierboven het vinkje \"Openstaand\" uitzet. Geen einddatum, en Google for Jobs blijft hem tonen. Uit: vul hieronder een einddatum in.",
+          defaultValue: true,
+        }),
         validThrough: fields.date({
           label: "Geldig tot en met",
           description:
-            "Laat leeg voor 90 dagen na de plaatsingsdatum. Is de datum verstreken, dan verdwijnt de vacature uit het overzicht en uit Google for Jobs; de pagina blijft bereikbaar met de melding dat de vacature gesloten is.",
+            "Alleen als \"Doorlopende vacature\" uit staat. Leeg betekent dan 90 dagen na de plaatsingsdatum. Is de datum verstreken, dan verdwijnt de vacature uit het overzicht en uit Google for Jobs; de pagina blijft bereikbaar met de melding dat de vacature gesloten is.",
         }),
         fotoBank: uitBank("Foto bij de vacature"),
         foto: pageFoto("vacatures")("Foto", "Laat leeg voor de standaardfoto bij deze vacature."),
