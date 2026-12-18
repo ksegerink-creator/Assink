@@ -3,6 +3,7 @@ import { getCollection } from "astro:content";
 import { stringify, Document, Scalar } from "yaml";
 import nodemailer from "nodemailer";
 import { SITE, CERTS } from "@data/site";
+import { eigenaarVoorZoekwoord, eigenaarPad } from "@data/onderwerp-eigenaar";
 
 /**
  * Automatische blogconceptgenerator — draait via een Vercel Cron Job
@@ -98,7 +99,7 @@ const ARTICLE_TOOL = {
     type: "object",
     properties: {
       title: { type: "string", description: "Titel van het artikel, max. ~70 tekens." },
-      intro: { type: "string", description: "Inleidende alinea van 2-4 zinnen." },
+      intro: { type: "string", description: "Inleidende alinea van 2-4 zinnen. Bevat precies één link naar de eigenaarpagina van dit onderwerp, als <a href=\"/pad/\">zoekwoord</a>, met het zoekwoord als ankertekst. Verder geen HTML." },
       secties: {
         type: "array",
         minItems: 2,
@@ -370,6 +371,21 @@ export const GET: APIRoute = async ({ request }) => {
 
     const onderwerp = wachtrij[0];
 
+    /**
+     * De dienstpagina die eigenaar is van dit onderwerp. Zonder zo'n link vangt
+     * het artikel het zoekverkeer en loopt het daar dood; met de link gaat het
+     * door naar de pagina waar iemand een aanvraag kan doen. Staat het
+     * kernwoord niet in de kaart, dan vragen we er niets over en vangt
+     * scripts/kennisbank-check.mjs het later af.
+     */
+    const eigenaar = eigenaarVoorZoekwoord(onderwerp.data.kernwoord ?? "");
+    const eigenaarOpdracht = eigenaar
+      ? `\n\nZet in de intro precies één link naar de eigenaarpagina van dit onderwerp: ` +
+        `<a href="${eigenaarPad(eigenaar)}">${eigenaar.anker}</a>. Gebruik die ankertekst letterlijk, ` +
+        `verwerk hem in een lopende zin, en link nergens anders in het artikel naar een andere ` +
+        `dienstpagina met diezelfde ankertekst.`
+      : "";
+
     // Al gepubliceerde kennisbankartikelen meegeven. Zonder deze lijst schrijft
     // het model over een onderwerp waar al een artikel over bestaat zonder
     // ernaar te verwijzen — zo miste het artikel over RVS 304/316 de link naar
@@ -404,7 +420,7 @@ export const GET: APIRoute = async ({ request }) => {
               role: "user",
               content: `Schrijf een artikel over: "${onderwerp.data.titel}"\n\nInstructie: ${onderwerp.data.onderwerp}${
                 onderwerp.data.kernwoord ? `\n\nRicht je waar natuurlijk op de zoekterm: "${onderwerp.data.kernwoord}".` : ""
-              }${bestaandeArtikelen}`,
+              }${eigenaarOpdracht}${bestaandeArtikelen}`,
             },
           ],
           tools: [ARTICLE_TOOL],
@@ -454,6 +470,9 @@ export const GET: APIRoute = async ({ request }) => {
       intro: artikel.intro,
       secties: artikel.secties,
       faq: artikel.faq,
+      // Zodat het artikel meteen onder "Verder lezen in de kennisbank" op de
+      // eigenaarpagina verschijnt; in Keystatic kan er met de hand bij.
+      ...(eigenaar ? { diensten: [eigenaar.slug] } : {}),
       gepubliceerd: false,
       seo: { title: artikel.seoTitle, description: artikel.seoDescription },
     });

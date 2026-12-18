@@ -11,10 +11,10 @@ intro: "Bij het uitwerken van een constructie komt vroeg of laat de vraag:
 secties:
   - kop: Wat is het verschil tussen lasersnijden en buislasersnijden?
     alineas:
-      - 2D-lasersnijden gebeurt op platte plaatmaterialen. De machine snijdt
+      - <a href="/plaatwerk/lasersnijden/">2D-lasersnijden</a> gebeurt op platte plaatmaterialen. De machine snijdt
         vlakke onderdelen uit een plaat staal, RVS of aluminium, waarna deze
         eventueel verder wordt bewerkt, bijvoorbeeld door kanten of lassen.
-      - Buislasersnijden werkt op ronde, rechthoekige of vierkante buizen en
+      - <a href="/buizenlaser/">Buislasersnijden</a> werkt op ronde, rechthoekige of vierkante buizen en
         profielen. De machine snijdt niet alleen doorsnedes af, maar kan ook
         contouren, sparingen, verstekken en aansluitingen direct in het profiel
         aanbrengen, zodat een lasconstructie met minder nabewerkingen in elkaar

@@ -14,7 +14,7 @@ secties:
       - >-
         Bij het lasersnijden smelt en verdampt de laser het materiaal langs de
         snijlijn. Aan de onderzijde van de plaat kan hierbij gesmolten materiaal
-        opnieuw stollen tot een dunne, scherpe rand: de braam. Hoe uitgesproken
+        opnieuw stollen tot een dunne, scherpe rand: de <a href="/plaatwerk/ontbramen/">braam</a>. Hoe uitgesproken
         die braam is, hangt af van het materiaal, de plaatdikte en de ingestelde
         snijparameters. Een braam is in de praktijk niet volledig te voorkomen;
         het is een normaal gevolg van het snijproces zelf.
@@ -98,7 +98,8 @@ faq:
       draagt juist bij aan een betrouwbare aanleg bij vervolgstappen zoals
       kanten en lassen.
 gepubliceerd: true
-diensten: []
+diensten:
+  - plaatwerk/ontbramen
 seo:
   title: 'Plaatwerk ontbramen: waarom deze stap belangrijk is'
   description: >-

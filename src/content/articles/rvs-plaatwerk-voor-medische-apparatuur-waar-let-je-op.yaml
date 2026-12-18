@@ -13,7 +13,7 @@ secties:
     alineas:
       - >-
         Bij medische apparatuur denken veel mensen meteen aan instrumenten en
-        implantaten. Het plaatwerk zit ergens anders: in het frame dat de
+        implantaten. Het <a href="/plaatwerk/rvs/">RVS plaatwerk</a> zit ergens anders: in het frame dat de
         apparatuur draagt, het onderstel waarop hij staat, en de omkasting,
         panelen en behuizingen die de techniek afschermen. Die delen komen niet
         in het lichaam, maar wel in een omgeving waar ze vaak schoongemaakt
@@ -102,8 +102,8 @@ faq:
       de metalen delen en samenstellingen volgens tekening en specificatie.
 gepubliceerd: true
 diensten:
-  - medische-industrie
   - plaatwerk/rvs
+  - medische-industrie
 seo:
   title: RVS-plaatwerk voor medische apparatuur
   description: >-

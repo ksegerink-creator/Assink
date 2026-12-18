@@ -3,7 +3,7 @@ slug: gegalvaniseerd-staal-lasersnijden-en-lassen-waar-let-je-op
 date: '2026-12-07'
 intro: >-
   Gegalvaniseerd staal combineert de sterkte van staal met een zinklaag die
-  corrosie tegengaat. Bij lasersnijden en lassen reageert die zinklaag echter
+  corrosie tegengaat. Bij lasersnijden en <a href="/plaatwerk/lassen/">laswerk</a> reageert die zinklaag echter
   anders dan het onderliggende staal, wat gevolgen heeft voor de snede, de
   lasverbinding en de afwerking. Voor een inkoper is het daarom belangrijk om
   vooraf aan te geven of een onderdeel na het snijden nog gelast of gecoat
@@ -96,7 +96,8 @@ faq:
       snijden gecoat wordt, zodat de snijkant en eventuele aangetaste zones
       hierin meegenomen kunnen worden.
 gepubliceerd: true
-diensten: []
+diensten:
+  - plaatwerk/lassen
 seo:
   title: 'Gegalvaniseerd staal lasersnijden: waar let je op?'
   description: >-
