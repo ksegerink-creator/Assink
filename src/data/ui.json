@@ -725,6 +725,11 @@
       "en": "Closed",
       "de": "Geschlossen"
     },
+    "vacancyApplyBefore": {
+      "nl": "Reageren tot",
+      "en": "Apply before",
+      "de": "Bewerben bis"
+    },
     "vacancyExpiredHead": {
       "nl": "Deze vacature is gesloten",
       "en": "This vacancy is closed",

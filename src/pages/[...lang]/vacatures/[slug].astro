@@ -36,6 +36,21 @@ const nav = (slug: string) => localizePath(slug, locale);
 const site = Astro.site ?? new URL(SITE.url);
 const verlopen = isVerlopen(v);
 const geldigTotDatum = geldigTot(v);
+/**
+ * De einddatum hoort ook zichtbaar op de pagina te staan, niet alleen in de
+ * JobPosting-data: wie de vacature leest, moet weten tot wanneer reageren zin
+ * heeft. Bij een verlopen vacature valt de badge weg; daar staat dan de
+ * melding dat de vacature gesloten is.
+ */
+const TAALCODE = { nl: "nl-NL", en: "en-GB", de: "de-DE" } as const;
+const geldigTotTekst =
+  !verlopen && geldigTotDatum
+    ? new Date(`${geldigTotDatum}T12:00:00Z`).toLocaleDateString(TAALCODE[locale], {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+      })
+    : "";
 
 // Tijdelijk sfeerbeeld per vacature (officiële fotografie volgt).
 const VAC_IMG: Record<string, string> = {
@@ -121,6 +136,9 @@ const vacImage = await kiesFoto(v.foto, v.fotoBank) ?? imageFor(VAC_IMG[v.slug] 
       {v.hours && <span class="badge">{v.hours}</span>}
       {v.education && <span class="badge">{v.education}</span>}
       {salaris && <span class="badge">{salaris}</span>}
+      {geldigTotTekst && (
+        <span class="badge">{t(locale, "vacancyApplyBefore")} {geldigTotTekst}</span>
+      )}
       {!v.open && <span class="badge">{t(locale, "vacancyClosed")}</span>}
     </div>
     <div class="vd-acts">
