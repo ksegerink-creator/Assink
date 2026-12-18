@@ -63,7 +63,7 @@ faq:
       voorraadafspraken leggen wij per klant vast, zodat afgeroepen bouwgroepen niet onnodig bij u op voorraad
       komen te staan.
   - vraag: Welke certificeringen hebben jullie voor machinebouw?
-    antwoord: Wij werken onder ISO 9001 voor het kwaliteitsmanagementsysteem, ISO 3834-2 voor smeltlassen en EN
+    antwoord: Wij werken onder ISO 9001 voor het kwaliteitsmanagementsysteem, ISO 3834-4 voor smeltlassen en EN
       1090-1 voor de uitvoering van staal- en aluminiumconstructies.
 related:
   - slug: verspaning
@@ -142,7 +142,7 @@ en:
         stock arrangements are agreed per customer, so that called-off assemblies do not end up sitting in
         your stock unnecessarily.
     - vraag: Which certifications do you hold for machine building?
-      antwoord: We work under ISO 9001 for the quality management system, ISO 3834-2 for fusion welding and EN
+      antwoord: We work under ISO 9001 for the quality management system, ISO 3834-4 for fusion welding and EN
         1090-1 for the execution of steel and aluminium structures.
   related:
     - label: Machining
@@ -178,7 +178,7 @@ en:
     - label: Assembly
       value: with us again — one point of contact for the dimensions of the whole
     - label: Standards
-      value: ISO 9001, welding under ISO 3834-2, load-bearing structures under EN 1090-1
+      value: ISO 9001, welding under ISO 3834-4, load-bearing structures under EN 1090-1
     - label: Delivery
       value: just in time for OEMs producing on call-off
   aanleveren:
@@ -249,7 +249,7 @@ de:
         Bestandsabsprachen legen wir je Kunde fest, damit abgerufene Baugruppen nicht unnötig bei Ihnen auf
         Lager liegen.
     - vraag: Welche Zertifizierungen haben Sie für den Maschinenbau?
-      antwoord: Wir arbeiten nach ISO 9001 für das Qualitätsmanagementsystem, ISO 3834-2 für das Schmelzschweißen
+      antwoord: Wir arbeiten nach ISO 9001 für das Qualitätsmanagementsystem, ISO 3834-4 für das Schmelzschweißen
         und EN 1090-1 für die Ausführung von Stahl- und Aluminiumkonstruktionen.
   related:
     - label: Zerspanung
@@ -285,7 +285,7 @@ de:
     - label: Zusammenbau
       value: wieder bei uns — ein Ansprechpartner für die Maßhaltigkeit des Ganzen
     - label: Normen
-      value: ISO 9001, Schweißen nach ISO 3834-2, tragende Konstruktionen nach EN 1090-1
+      value: ISO 9001, Schweißen nach ISO 3834-4, tragende Konstruktionen nach EN 1090-1
     - label: Lieferung
       value: just in time für OEM-Kunden, die auf Abruf produzieren
   aanleveren:
@@ -317,7 +317,7 @@ specs:
   - label: Samenstellen
     value: weer bij ons — één aanspreekpunt voor de maatvoering van het geheel
   - label: Normen
-    value: ISO 9001, laswerk onder ISO 3834-2, draagconstructies onder EN 1090-1
+    value: ISO 9001, laswerk onder ISO 3834-4, draagconstructies onder EN 1090-1
   - label: Levering
     value: just-in-time voor OEM'ers die op afroep produceren
 aanleveren:

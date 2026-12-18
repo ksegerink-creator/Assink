@@ -83,6 +83,9 @@ jobs:
       - name: Interne links kennisbank controleren
         run: npm run kb:check
 
+      - name: Feiten controleren
+        run: npm run feiten:check
+
       - name: Build controleren
         run: |
           test -f dist-apache/public_html/.htaccess

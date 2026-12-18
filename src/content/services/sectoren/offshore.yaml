@@ -14,12 +14,12 @@ heroPhoto:
   comp: "Representatief werk uit deze sector"
 body:
   - "Voor offshore-toepassingen leveren we frames, behuizingen, bordessen en gelaste samenstellingen tot 10 ton. De materiaalkeuze bepaalt de levensduur: waar zeewater bij komt, adviseren we RVS 316 in plaats van 304."
-  - "Ons laswerk valt onder ISO 3834-2 en voor staalconstructies zijn we gecertificeerd volgens EN 1090-1. Materiaalcertificaten en maatcontroles leggen we per order vast, zodat de herleidbaarheid geregeld is. Conserveren en coaten besteden we uit aan een vaste partner."
+  - "Ons laswerk valt onder ISO 3834-4 en voor staalconstructies zijn we gecertificeerd volgens EN 1090-1. Materiaalcertificaten en maatcontroles leggen we per order vast, zodat de herleidbaarheid geregeld is. Conserveren en coaten besteden we uit aan een vaste partner."
 materials: ["RVS 316", "RVS 304", "Staal", "Aluminium"]
 process:
   - { step: "Materiaalkeuze", desc: "Advies op corrosieklasse en toepassing." }
   - { step: "Snijden & kanten", desc: "Laser- en buislasersnijden, kanten." }
-  - { step: "Lassen", desc: "Gekwalificeerde processen volgens ISO 3834-2." }
+  - { step: "Lassen", desc: "Gekwalificeerde processen volgens ISO 3834-4." }
   - { step: "Keuring & documentatie", desc: "Maatcontrole en vastlegging per order." }
 applications: ["Frames en bordessen", "Behuizingen", "Gelaste samenstellingen tot 10 ton"]
 related:
@@ -31,7 +31,7 @@ kerncijfers:
   label: max. stukgewicht
 - waarde: RVS 316
   label: bij zeewater
-- waarde: ISO 3834-2
+- waarde: ISO 3834-4
   label: laswerk
 - waarde: EN 1090-1
   label: staalconstructies
@@ -45,14 +45,14 @@ faq:
   antwoord: Waar zeewater bij komt, adviseren we RVS 316 in plaats van 304. De materiaalkeuze bepaalt in een zoute
     omgeving grotendeels de levensduur; daar denken we graag in mee voordat de tekening definitief is.
 - vraag: Welke certificering hebben jullie voor laswerk?
-  antwoord: Ons laswerk valt onder ISO 3834-2, en voor staalconstructies zijn we gecertificeerd volgens EN 1090-1.
+  antwoord: Ons laswerk valt onder ISO 3834-4, en voor staalconstructies zijn we gecertificeerd volgens EN 1090-1.
     Daarnaast werken we onder ISO 9001.
 - vraag: Verzorgen jullie ook het conserveren en coaten?
   antwoord: Conserveren en coaten besteden wij uit aan een vaste partner. U houdt één aanspreekpunt; wij leveren
     het werk compleet af.
 seo:
   title: Plaatwerk en constructies voor offshore
-  description: "Frames, behuizingen en gelaste samenstellingen tot 10 ton voor offshore, in RVS 316 en staal. Laswerk onder ISO 3834-2, staalconstructies volgens EN 1090-1."
+  description: "Frames, behuizingen en gelaste samenstellingen tot 10 ton voor offshore, in RVS 316 en staal. Laswerk onder ISO 3834-4, staalconstructies volgens EN 1090-1."
 translated: ["nl"]
 
 # Engelse vertaling. Alleen tekst: foto's, slug en volgorde komen uit het Nederlands hierboven.
@@ -69,7 +69,7 @@ en:
   - 'For offshore applications we supply frames, enclosures, platforms and welded assemblies up to 10 tonnes.
     Material choice determines service life: where seawater is involved, we advise stainless steel 316 rather
     than 304.'
-  - Our welding falls under ISO 3834-2, and for steel structures we are certified to EN 1090-1. Material
+  - Our welding falls under ISO 3834-4, and for steel structures we are certified to EN 1090-1. Material
     certificates and dimensional checks are recorded per order, so traceability is covered. Preservation
     and coating are outsourced to a regular partner.
   materials:
@@ -83,7 +83,7 @@ en:
   - step: Cutting & bending
     desc: Laser and tube laser cutting, bending.
   - step: Welding
-    desc: Qualified procedures to ISO 3834-2.
+    desc: Qualified procedures to ISO 3834-4.
   - step: Inspection & documentation
     desc: Dimensional checks and records per order.
   applications:
@@ -102,7 +102,7 @@ en:
     label: max. piece weight
   - waarde: '316'
     label: stainless steel for seawater
-  - waarde: ISO 3834-2
+  - waarde: ISO 3834-4
     label: welding
   - waarde: EN 1090-1
     label: steel structures
@@ -116,14 +116,14 @@ en:
     antwoord: Where seawater is involved, we recommend 316 rather than 304. In a salty environment the choice of material
       largely determines service life; we are glad to advise before the drawing is final.
   - vraag: Which certification do you hold for welding?
-    antwoord: Our welding falls under ISO 3834-2, and for steel structures we are certified to EN 1090-1. We also
+    antwoord: Our welding falls under ISO 3834-4, and for steel structures we are certified to EN 1090-1. We also
       work under ISO 9001.
   - vraag: Do you also take care of preservation and coating?
     antwoord: Preservation and coating are outsourced to a regular partner. You keep a single point of contact; we
       deliver the work complete.
   seo:
     title: Offshore sheet metal and constructions
-    description: Frames, enclosures and welded assemblies up to 10 tonnes for offshore, in 316 stainless steel and steel. Welding under ISO 3834-2, structures to EN 1090-1.
+    description: Frames, enclosures and welded assemblies up to 10 tonnes for offshore, in 316 stainless steel and steel. Welding under ISO 3834-4, structures to EN 1090-1.
 
 # Duitse vertaling. Alleen tekst: foto's, slug en volgorde komen uit het Nederlands hierboven.
 de:
@@ -139,7 +139,7 @@ de:
   - 'Für Offshore-Anwendungen liefern wir Rahmen, Gehäuse, Bühnen und geschweißte Baugruppen bis 10 Tonnen.
     Die Materialwahl bestimmt die Lebensdauer: Wo Seewasser hinzukommt, empfehlen wir Edelstahl 316 statt
     304.'
-  - Unsere Schweißarbeiten fallen unter ISO 3834-2, für Stahlkonstruktionen sind wir nach EN 1090-1 zertifiziert.
+  - Unsere Schweißarbeiten fallen unter ISO 3834-4, für Stahlkonstruktionen sind wir nach EN 1090-1 zertifiziert.
     Materialzeugnisse und Maßkontrollen halten wir pro Auftrag fest, sodass die Nachvollziehbarkeit geregelt
     ist. Konservieren und Beschichten geben wir an einen festen Partner.
   materials:
@@ -153,7 +153,7 @@ de:
   - step: Schneiden & Abkanten
     desc: Laser- und Rohrlaserschneiden, Abkanten.
   - step: Schweißen
-    desc: Qualifizierte Verfahren nach ISO 3834-2.
+    desc: Qualifizierte Verfahren nach ISO 3834-4.
   - step: Prüfung & Dokumentation
     desc: Maßkontrolle und Aufzeichnung pro Auftrag.
   applications:
@@ -172,7 +172,7 @@ de:
     label: max. Stückgewicht
   - waarde: '316'
     label: Edelstahl bei Meerwasser
-  - waarde: ISO 3834-2
+  - waarde: ISO 3834-4
     label: Schweißen
   - waarde: EN 1090-1
     label: Stahlkonstruktionen
@@ -186,11 +186,11 @@ de:
     antwoord: Wo Meerwasser ins Spiel kommt, empfehlen wir 316 statt 304. In salzhaltiger Umgebung bestimmt die Werkstoffwahl
       weitgehend die Lebensdauer; dazu beraten wir gerne, bevor die Zeichnung endgültig ist.
   - vraag: Welche Zertifizierung haben Sie für Schweißarbeiten?
-    antwoord: Unsere Schweißarbeiten fallen unter ISO 3834-2, und für Stahlkonstruktionen sind wir nach EN 1090-1
+    antwoord: Unsere Schweißarbeiten fallen unter ISO 3834-4, und für Stahlkonstruktionen sind wir nach EN 1090-1
       zertifiziert. Außerdem arbeiten wir nach ISO 9001.
   - vraag: Übernehmen Sie auch Konservierung und Beschichtung?
     antwoord: Konservieren und Beschichten vergeben wir an einen festen Partner. Sie behalten einen Ansprechpartner;
       wir liefern die Arbeit komplett ab.
   seo:
     title: Offshore — Konstruktionen und Blech
-    description: Rahmen, Gehäuse und Schweißbaugruppen bis 10 t für Offshore, in Edelstahl 316 und Stahl. Schweißen unter ISO 3834-2, Stahlkonstruktionen nach EN 1090-1.
+    description: Rahmen, Gehäuse und Schweißbaugruppen bis 10 t für Offshore, in Edelstahl 316 und Stahl. Schweißen unter ISO 3834-4, Stahlkonstruktionen nach EN 1090-1.

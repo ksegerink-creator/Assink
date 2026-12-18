@@ -68,7 +68,7 @@ specs:
   - label: Conserveren
     value: poedercoaten, verzinken en natlakken via vaste partners
   - label: Gelaste constructies
-    value: ISO 3834-2 en EN 1090-1, tot 10 ton stukgewicht
+    value: ISO 3834-4 en EN 1090-1, tot 10 ton stukgewicht
 kerncijfers:
   - waarde: 25 mm
     label: max. plaatdikte staal
@@ -194,7 +194,7 @@ en:
     - label: Protective coating
       value: powder coating, galvanising and wet painting via regular partners
     - label: Welded structures
-      value: ISO 3834-2 and EN 1090-1, up to 10 tonnes piece weight
+      value: ISO 3834-4 and EN 1090-1, up to 10 tonnes piece weight
   kerncijfers:
     - waarde: 25 mm
       label: max. sheet thickness, steel
@@ -316,7 +316,7 @@ de:
     - label: Korrosionsschutz
       value: Pulverbeschichten, Verzinken und Nasslackieren über feste Partner
     - label: Geschweißte Konstruktionen
-      value: ISO 3834-2 und EN 1090-1, bis 10 Tonnen Stückgewicht
+      value: ISO 3834-4 und EN 1090-1, bis 10 Tonnen Stückgewicht
   kerncijfers:
     - waarde: 25 mm
       label: max. Blechdicke Stahl

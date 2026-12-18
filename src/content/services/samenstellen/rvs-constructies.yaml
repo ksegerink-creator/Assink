@@ -181,7 +181,7 @@ en:
     - label: Capacity
       value: up to 10 tonnes piece weight and 8 m build height
     - label: Standards
-      value: welding under ISO 3834-2, load-bearing structures under EN 1090-1, quality system ISO 9001
+      value: welding under ISO 3834-4, load-bearing structures under EN 1090-1, quality system ISO 9001
   aanleveren:
     - A PDF drawing and a 3D STEP file
     - The required stainless grade — 304 or 316
@@ -292,7 +292,7 @@ de:
     - label: Kapazität
       value: bis 10 Tonnen Stückgewicht und 8 m Bauhöhe
     - label: Normen
-      value: Schweißen nach ISO 3834-2, tragende Konstruktionen nach EN 1090-1, Qualitätssystem ISO 9001
+      value: Schweißen nach ISO 3834-4, tragende Konstruktionen nach EN 1090-1, Qualitätssystem ISO 9001
   aanleveren:
     - PDF-Zeichnung und eine 3D-STEP-Datei
     - Die gewünschte Edelstahlgüte — 304 oder 316
@@ -328,7 +328,7 @@ specs:
   - label: Capaciteit
     value: tot 10 ton stukgewicht en 8 m bouwhoogte
   - label: Normen
-    value: lassen onder ISO 3834-2, draagconstructies onder EN 1090-1, kwaliteitssysteem ISO 9001
+    value: lassen onder ISO 3834-4, draagconstructies onder EN 1090-1, kwaliteitssysteem ISO 9001
 aanleveren:
   - PDF-tekening en een 3D STEP-bestand
   - De gewenste RVS-kwaliteit — 304 of 316
