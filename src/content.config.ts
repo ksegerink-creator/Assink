@@ -192,10 +192,17 @@ const vacancies = defineCollection({
       .union([z.string(), z.date()])
       .transform((d) => (d instanceof Date ? d.toISOString().slice(0, 10) : d))
       .optional(),
-    // Tot wanneer de vacature geldig is (JJJJ-MM-DD). Leeg → 90 dagen na de
-    // plaatsingsdatum, zie src/utils/vacature.ts. Ligt de datum in het
-    // verleden, dan verdwijnt de vacature uit het overzicht en vervalt de
-    // JobPosting-data; de pagina zelf blijft bereikbaar met een melding.
+    // Doorlopende vacature: blijft openstaan tot iemand hem met de hand
+    // sluit. Geen einddatum in de JobPosting-data, geen "Reageren tot" op de
+    // pagina en geen 90-dagenregel. Dit is de normale situatie bij Assink &
+    // Schipholt: er wordt doorlopend geworven, en een vacature die vanzelf
+    // verloopt is een vacature die stilletjes uit Google verdwijnt.
+    doorlopend: z.boolean().default(true),
+    // Alleen van toepassing als "doorlopend" uit staat: tot wanneer de
+    // vacature geldig is (JJJJ-MM-DD). Leeg → 90 dagen na de plaatsingsdatum,
+    // zie src/utils/vacature.ts. Ligt de datum in het verleden, dan verdwijnt
+    // de vacature uit het overzicht en vervalt de JobPosting-data; de pagina
+    // zelf blijft bereikbaar met een melding.
     validThrough: z
       .union([z.string(), z.date()])
       .transform((d) => (d instanceof Date ? d.toISOString().slice(0, 10) : d))

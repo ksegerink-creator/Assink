@@ -25,7 +25,7 @@ aanbod:
 - Een werkgever die blij is met je ervaring
 sollicitatieLink: https://www.twentekracht.nl/vacatures/gepensioneerde-chauffeur
 geplaatst: '2026-10-14'
-validThrough: '2027-03-31'
+doorlopend: true
 photo:
   subject: Chauffeur bij een geladen bestelbus voor het bedrijfspand
   orient: Liggend 4:3

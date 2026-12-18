@@ -49,15 +49,25 @@ export function vacatureBeschrijving({ intro, blokken }: BeschrijvingDelen): str
 /** Aantal dagen dat een vacature standaard geldig blijft als er niets is ingevuld. */
 export const STANDAARD_GELDIGHEID_DAGEN = 90;
 
+/** Wat we van een vacature nodig hebben om te bepalen of hij nog loopt. */
+export interface Looptijd {
+  /** Doorlopend geworven: geen einddatum, sluiten gebeurt met de hand. */
+  doorlopend?: boolean;
+  validThrough?: string;
+  geplaatst?: string;
+}
+
 /**
  * Tot wanneer de vacature geldig is, als JJJJ-MM-DD.
  *
- * Staat er in de content een einddatum, dan telt die. Anders rekenen we vanaf
- * de plaatsingsdatum 90 dagen door. Bewust niet vanaf de builddatum: dan zou
- * elke publicatie van de site de houdbaarheid oprekken en zou een vacature uit
- * 2024 vandaag nog "geldig" heten.
+ * Een doorlopende vacature heeft geen einddatum: die blijft staan tot iemand
+ * hem in Keystatic sluit. Anders telt de datum uit de content, en als die
+ * leeg is rekenen we vanaf de plaatsingsdatum 90 dagen door. Bewust niet
+ * vanaf de builddatum: dan zou elke publicatie van de site de houdbaarheid
+ * oprekken en zou een vacature uit 2024 vandaag nog "geldig" heten.
  */
-export function geldigTot(v: { validThrough?: string; geplaatst?: string }): string | undefined {
+export function geldigTot(v: Looptijd): string | undefined {
+  if (v.doorlopend !== false) return undefined;
   if (v.validThrough) return v.validThrough;
   if (!v.geplaatst) return undefined;
   const d = new Date(`${v.geplaatst}T00:00:00Z`);
@@ -67,14 +77,11 @@ export function geldigTot(v: { validThrough?: string; geplaatst?: string }): str
 }
 
 /**
- * Is de vacature verlopen? Zonder einddatum én zonder plaatsingsdatum kunnen
- * we daar niets over zeggen; die telt dan als lopend, zodat een vacature niet
- * per ongeluk verdwijnt door een leeg veld.
+ * Is de vacature verlopen? Een doorlopende vacature nooit. En zonder einddatum
+ * én zonder plaatsingsdatum kunnen we er niets over zeggen; die telt dan als
+ * lopend, zodat een vacature niet per ongeluk verdwijnt door een leeg veld.
  */
-export function isVerlopen(
-  v: { validThrough?: string; geplaatst?: string },
-  nu: Date = new Date(),
-): boolean {
+export function isVerlopen(v: Looptijd, nu: Date = new Date()): boolean {
   const tot = geldigTot(v);
   if (!tot) return false;
   return tot < nu.toISOString().slice(0, 10);
