@@ -25,7 +25,7 @@ body:
     verplaatsen; boven 5 ton hijsen we in tandem met twee kranen.
   - >-
     EN 1090-1 regelt de uitvoering van staal- en aluminiumconstructies met
-    CE-markering; ISO 3834-2 regelt de lasprocessen. Van ingangscontrole tot
+    CE-markering; ISO 3834-4 regelt de lasprocessen. Van ingangscontrole tot
     eindkeuring documenteren we de stappen, zodat een opdrachtgever kan zien wat
     er is gedaan.
 materials:
@@ -39,7 +39,7 @@ process:
   - step: Snijden & kanten
     desc: Laser- en buislasersnijden, kanten.
   - step: Lassen
-    desc: Gekwalificeerde processen, ISO 3834-2.
+    desc: Gekwalificeerde processen, ISO 3834-4.
   - step: Eindkeuring
     desc: Maatcontrole en vrijgave met documentatie.
 specs: []
@@ -67,7 +67,7 @@ faq:
       EN 1090-1 regelt de uitvoering van staal- en aluminiumconstructies met
       CE-markering. Wij zijn volgens deze norm gecertificeerd, zodat
       draagconstructies CE-conform geleverd kunnen worden. De lasprocessen
-      vallen daarnaast onder ISO 3834-2.
+      vallen daarnaast onder ISO 3834-4.
   - vraag: Welke documentatie leveren jullie mee?
     antwoord: >-
       Van ingangscontrole tot eindkeuring leggen we de stappen vast:
@@ -85,7 +85,7 @@ related:
     desc: Zwaar gelast constructiewerk.
   - slug: kwaliteit
     label: Kwaliteit
-    desc: EN 1090-1 en ISO 3834-2.
+    desc: EN 1090-1 en ISO 3834-4.
   - slug: buizenlaser
     label: Buislasersnijden
     desc: Profielen op maat.
@@ -94,7 +94,7 @@ seo:
   title: Staalconstructies volgens EN 1090-1
   description: >-
     Staalconstructies, frames en behuizingen voor infratechniek, gecertificeerd
-    volgens EN 1090-1 en ISO 3834-2. Gedocumenteerd van ingangscontrole tot
+    volgens EN 1090-1 en ISO 3834-4. Gedocumenteerd van ingangscontrole tot
     eindkeuring.
 translated:
   - nl
@@ -116,7 +116,7 @@ en:
       5-tonne overhead cranes; above 5 tonnes we lift in tandem with two cranes.
     - >-
       EN 1090-1 governs the execution of steel and aluminium structures with CE
-      marking; ISO 3834-2 governs the welding procedures. From incoming
+      marking; ISO 3834-4 governs the welding procedures. From incoming
       inspection to final inspection we document the steps, so a client can see
       what has been done.
   materials:
@@ -130,7 +130,7 @@ en:
     - step: Cutting & bending
       desc: Laser and tube laser cutting, bending.
     - step: Welding
-      desc: Qualified procedures, ISO 3834-2.
+      desc: Qualified procedures, ISO 3834-4.
     - step: Final inspection
       desc: Dimensional check and release with documentation.
   specs: []
@@ -158,7 +158,7 @@ en:
         EN 1090-1 governs the execution of steel and aluminium structures with
         CE marking. We are certified to this standard, so load-bearing
         structures can be supplied CE-compliant. The welding processes also fall
-        under ISO 3834-2.
+        under ISO 3834-4.
     - vraag: What documentation do you supply?
       antwoord: >-
         From incoming inspection to final inspection we record the steps:
@@ -174,7 +174,7 @@ en:
     - label: Welded constructions
       desc: Heavy structural work.
     - label: Quality
-      desc: EN 1090-1 and ISO 3834-2.
+      desc: EN 1090-1 and ISO 3834-4.
     - label: Tube laser cutting
       desc: Profiles cut to size.
   cards: []
@@ -182,7 +182,7 @@ en:
     title: Steel structures to EN 1090-1
     description: >-
       Steel structures, frames and enclosures for infrastructure, certified to
-      EN 1090-1 and ISO 3834-2. Documented from incoming inspection to final
+      EN 1090-1 and ISO 3834-4. Documented from incoming inspection to final
       release.
 de:
   title: Infrastruktur
@@ -203,7 +203,7 @@ de:
       Tandem mit zwei Kranen.
     - >-
       EN 1090-1 regelt die Ausführung von Stahl- und Aluminiumtragwerken mit
-      CE-Kennzeichnung, ISO 3834-2 regelt die Schweißverfahren. Von der
+      CE-Kennzeichnung, ISO 3834-4 regelt die Schweißverfahren. Von der
       Eingangskontrolle bis zur Endprüfung dokumentieren wir die Schritte,
       sodass ein Auftraggeber nachvollziehen kann, was ausgeführt wurde.
   materials:
@@ -217,7 +217,7 @@ de:
     - step: Schneiden & Abkanten
       desc: Laser- und Rohrlaserschneiden, Abkanten.
     - step: Schweißen
-      desc: Qualifizierte Verfahren, ISO 3834-2.
+      desc: Qualifizierte Verfahren, ISO 3834-4.
     - step: Endprüfung
       desc: Maßkontrolle und Freigabe mit Dokumentation.
   specs: []
@@ -245,7 +245,7 @@ de:
         EN 1090-1 regelt die Ausführung von Stahl- und Aluminiumkonstruktionen
         mit CE-Kennzeichnung. Wir sind nach dieser Norm zertifiziert, sodass
         tragende Konstruktionen CE-konform geliefert werden können. Die
-        Schweißprozesse fallen zudem unter ISO 3834-2.
+        Schweißprozesse fallen zudem unter ISO 3834-4.
     - vraag: Welche Dokumentation liefern Sie mit?
       antwoord: >-
         Von der Eingangskontrolle bis zur Endprüfung halten wir die Schritte
@@ -261,7 +261,7 @@ de:
     - label: Konstruktionen
       desc: Schwere geschweißte Konstruktionsarbeit.
     - label: Qualität
-      desc: EN 1090-1 und ISO 3834-2.
+      desc: EN 1090-1 und ISO 3834-4.
     - label: Rohrlaserschneiden
       desc: Profile nach Maß.
   cards: []
@@ -269,5 +269,5 @@ de:
     title: Stahlkonstruktionen nach EN 1090-1
     description: >-
       Stahlkonstruktionen, Rahmen und Gehäuse für die Infrastruktur,
-      zertifiziert nach EN 1090-1 und ISO 3834-2. Dokumentiert von
+      zertifiziert nach EN 1090-1 und ISO 3834-4. Dokumentiert von
       Eingangskontrolle bis Endprüfung.

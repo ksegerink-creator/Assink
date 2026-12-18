@@ -15,13 +15,13 @@ heroPhoto:
 body:
   - "Voor bouwers van medische apparatuur en laboratoriumapparatuur maken we frames, onderstellen, omkastingen, panelen en behuizingen. Het gaat om de constructie en de buitenkant van de apparatuur: implantaten en instrumenten die in het lichaam komen maken wij niet."
   - "Apparatuur in een medische omgeving wordt vaak gereinigd en gedesinfecteerd. Daarom werken we meestal in RVS 304 of 316, lassen we met TIG en werken we naden en randen glad af. Na het lassen passiveren we, zodat de beschermende oxidelaag zich herstelt; waar een egaal oppervlak gewenst is, stralen we met glasparels."
-  - "Lasersnijden, kanten, lassen en nabewerken gebeuren onder één dak in Hengelo. Kanten doen we volgens ISO 2768 en het laswerk valt onder ISO 3834-2, met maatcontrole voordat een serie doorloopt."
+  - "Lasersnijden, kanten, lassen en nabewerken gebeuren onder één dak in Hengelo. Kanten doen we volgens ISO 2768 en het laswerk valt onder ISO 3834-4, met maatcontrole voordat een serie doorloopt."
   - "Wij zijn niet gecertificeerd volgens ISO 13485 en assembleren niet in een cleanroom. Wij leveren de metalen delen en samenstellingen aan; de eindassemblage en de medische registratie liggen bij de fabrikant van het apparaat."
 materials: ["RVS 304", "RVS 316", "Aluminium"]
 process:
   - { step: "Engineering", desc: "Meedenken over maakbaarheid, lasvolgorde en reinigbaarheid." }
   - { step: "Snijden & kanten", desc: "Lasersnijden en kanten volgens ISO 2768." }
-  - { step: "Lassen", desc: "TIG-lassen onder ISO 3834-2, naden glad afgewerkt." }
+  - { step: "Lassen", desc: "TIG-lassen onder ISO 3834-4, naden glad afgewerkt." }
   - { step: "Afwerken", desc: "Ontbramen, glasparelstralen en passiveren." }
 applications: ["Frames en onderstellen", "Omkastingen en behuizingen", "Panelen", "Gelaste samenstellingen"]
 related:
@@ -31,7 +31,7 @@ related:
 kerncijfers:
 - waarde: 304 / 316
   label: RVS-kwaliteiten
-- waarde: ISO 3834-2
+- waarde: ISO 3834-4
   label: lassen
 - waarde: ISO 2768
   label: kanttoleranties
@@ -44,7 +44,7 @@ aanleveren:
 - Gewenste oppervlakteafwerking per deel
 faq:
 - vraag: Zijn jullie gecertificeerd volgens ISO 13485?
-  antwoord: Nee. Wij zijn gecertificeerd volgens ISO 9001, ISO 3834-2 en EN 1090-1. ISO 13485 geldt voor de fabrikant van
+  antwoord: Nee. Wij zijn gecertificeerd volgens ISO 9001, ISO 3834-4 en EN 1090-1. ISO 13485 geldt voor de fabrikant van
     het medische hulpmiddel; wij leveren de metalen delen en samenstellingen volgens uw tekening en specificatie.
 - vraag: Welke afwerking leveren jullie voor medische apparatuur?
   antwoord: Meestal RVS 304 of 316 met glad afgewerkte lasnaden. Na het lassen passiveren we; waar een egaal oppervlak
@@ -54,7 +54,7 @@ faq:
     gebeurt bij u of uw assemblagepartner.
 seo:
   title: Plaatwerk voor de medische industrie
-  description: "RVS-plaatwerk, frames en behuizingen voor medische apparatuur. TIG-lassen onder ISO 3834-2, glad afgewerkte naden, passiveren en glasparelstralen."
+  description: "RVS-plaatwerk, frames en behuizingen voor medische apparatuur. TIG-lassen onder ISO 3834-4, glad afgewerkte naden, passiveren en glasparelstralen."
 translated: ["nl"]
 
 # Engelse vertaling. Alleen tekst: foto's, slug en volgorde komen uit het Nederlands hierboven.
@@ -74,7 +74,7 @@ en:
     steel 304 or 316, weld with TIG and finish seams and edges smooth. After welding we passivate, so the protective
     oxide layer recovers; where an even surface is required, we glass-bead blast.
   - Laser cutting, bending, welding and finishing take place under one roof in Hengelo. Bending follows ISO 2768,
-    welding falls under ISO 3834-2, and dimensions are checked before a series runs.
+    welding falls under ISO 3834-4, and dimensions are checked before a series runs.
   - We are not certified to ISO 13485 and do not assemble in a cleanroom. We supply the metal parts and assemblies;
     final assembly and medical registration remain with the manufacturer of the device.
   materials:
@@ -87,7 +87,7 @@ en:
   - step: Cutting & bending
     desc: Laser cutting and bending to ISO 2768.
   - step: Welding
-    desc: TIG welding under ISO 3834-2, seams finished smooth.
+    desc: TIG welding under ISO 3834-4, seams finished smooth.
   - step: Finishing
     desc: Deburring, glass-bead blasting and passivation.
   applications:
@@ -105,7 +105,7 @@ en:
   kerncijfers:
   - waarde: 304 / 316
     label: stainless steel grades
-  - waarde: ISO 3834-2
+  - waarde: ISO 3834-4
     label: welding
   - waarde: ISO 2768
     label: bending tolerances
@@ -118,7 +118,7 @@ en:
   - Required surface finish per part
   faq:
   - vraag: Are you certified to ISO 13485?
-    antwoord: No. We are certified to ISO 9001, ISO 3834-2 and EN 1090-1. ISO 13485 applies to the manufacturer of the
+    antwoord: No. We are certified to ISO 9001, ISO 3834-4 and EN 1090-1. ISO 13485 applies to the manufacturer of the
       medical device; we supply the metal parts and assemblies to your drawing and specification.
   - vraag: Which finish do you supply for medical equipment?
     antwoord: Usually stainless steel 304 or 316 with smoothly finished weld seams. After welding we passivate; where an
@@ -128,7 +128,7 @@ en:
       site or at your assembly partner.
   seo:
     title: Sheet metal for the medical industry
-    description: Stainless steel sheet metal, frames and enclosures for medical equipment. TIG welding under ISO 3834-2, smooth seams, passivation and glass-bead blasting.
+    description: Stainless steel sheet metal, frames and enclosures for medical equipment. TIG welding under ISO 3834-4, smooth seams, passivation and glass-bead blasting.
 
 # Duitse vertaling. Alleen tekst: foto's, slug en volgorde komen uit het Nederlands hierboven.
 de:
@@ -148,7 +148,7 @@ de:
     sich die schützende Oxidschicht wieder bildet; wo eine gleichmäßige Oberfläche gewünscht ist, strahlen wir mit
     Glasperlen.
   - Laserschneiden, Abkanten, Schweißen und Nachbearbeitung erfolgen unter einem Dach in Hengelo. Abgekantet wird
-    nach ISO 2768, das Schweißen erfolgt nach ISO 3834-2, und vor dem Serienlauf prüfen wir die Maße.
+    nach ISO 2768, das Schweißen erfolgt nach ISO 3834-4, und vor dem Serienlauf prüfen wir die Maße.
   - Wir sind nicht nach ISO 13485 zertifiziert und montieren nicht im Reinraum. Wir liefern die Metallteile und
     Baugruppen; Endmontage und Zulassung liegen beim Hersteller des Geräts.
   materials:
@@ -161,7 +161,7 @@ de:
   - step: Schneiden & Abkanten
     desc: Laserschneiden und Abkanten nach ISO 2768.
   - step: Schweißen
-    desc: WIG-Schweißen nach ISO 3834-2, Nähte glatt ausgearbeitet.
+    desc: WIG-Schweißen nach ISO 3834-4, Nähte glatt ausgearbeitet.
   - step: Nachbearbeitung
     desc: Entgraten, Glasperlstrahlen und Passivieren.
   applications:
@@ -179,7 +179,7 @@ de:
   kerncijfers:
   - waarde: 304 / 316
     label: Edelstahlgüten
-  - waarde: ISO 3834-2
+  - waarde: ISO 3834-4
     label: Schweißen
   - waarde: ISO 2768
     label: Abkanttoleranzen
@@ -192,7 +192,7 @@ de:
   - Gewünschte Oberfläche je Teil
   faq:
   - vraag: Sind Sie nach ISO 13485 zertifiziert?
-    antwoord: Nein. Wir sind nach ISO 9001, ISO 3834-2 und EN 1090-1 zertifiziert. ISO 13485 gilt für den Hersteller des
+    antwoord: Nein. Wir sind nach ISO 9001, ISO 3834-4 und EN 1090-1 zertifiziert. ISO 13485 gilt für den Hersteller des
       Medizinprodukts; wir liefern die Metallteile und Baugruppen nach Ihrer Zeichnung und Spezifikation.
   - vraag: Welche Oberfläche liefern Sie für medizinische Geräte?
     antwoord: Meist Edelstahl 304 oder 316 mit glatt ausgearbeiteten Schweißnähten. Nach dem Schweißen passivieren wir;
@@ -202,4 +202,4 @@ de:
       erfolgt bei Ihnen oder Ihrem Montagepartner.
   seo:
     title: Blechbearbeitung für die Medizintechnik
-    description: Edelstahlblech, Rahmen und Gehäuse für medizinische Geräte. WIG-Schweißen nach ISO 3834-2, glatte Nähte, Passivieren und Glasperlstrahlen.
+    description: Edelstahlblech, Rahmen und Gehäuse für medizinische Geräte. WIG-Schweißen nach ISO 3834-4, glatte Nähte, Passivieren und Glasperlstrahlen.

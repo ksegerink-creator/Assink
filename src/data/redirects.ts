@@ -63,6 +63,13 @@ export const REDIRECTS: Record<string, string> = {
   // Oude 404-pagina's waren echte, indexeerbare pagina's.
   "/404-pagina": "/",
 
+  // ── 3c. Certificering rechtgezet (18 december 2026) ───────────────────
+  // Assink & Schipholt is gecertificeerd volgens ISO 3834-4, niet -2. Het
+  // kennisbankartikel droeg dat onjuiste nummer in zijn URL; die URL stond
+  // live en was geïndexeerd, dus hij gaat met een 301 naar de nieuwe.
+  "/kennisbank/iso-3834-2-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk":
+    "/kennisbank/iso-3834-4-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk/",
+
   // ── 3b. Vervallen vacatures (12 november 2026) ────────────────────────
   // Deze vacatures zijn door de klant ingetrokken. De URL's stonden live en
   // waren geïndexeerd, dus ze gaan naar het vacatureoverzicht in plaats van

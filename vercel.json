@@ -194,6 +194,11 @@
       "permanent": true
     },
     {
+      "source": "/kennisbank/iso-3834-2-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk(/?)",
+      "destination": "/kennisbank/iso-3834-4-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk/",
+      "permanent": true
+    },
+    {
       "source": "/vacatures/vakantiewerk(/?)",
       "destination": "/vacatures/",
       "permanent": true

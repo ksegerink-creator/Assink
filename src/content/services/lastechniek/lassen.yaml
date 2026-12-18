@@ -51,7 +51,7 @@ related:
     desc: TIG/MIG in aluminium.
 seo:
   title: Lassen — hand- en laserlassen
-  description: 'Hand- en laserlassen in staal en RVS onder ISO 3834-2: van enkelstuks tot series, met constante lasnaadkwaliteit. Uit Hengelo, Twente.'
+  description: 'Hand- en laserlassen in staal en RVS onder ISO 3834-4: van enkelstuks tot series, met constante lasnaadkwaliteit. Uit Hengelo, Twente.'
 translated:
   - nl
 faq:
@@ -61,7 +61,7 @@ faq:
       grotere series — MIG met inert gas voor RVS en aluminium, MAG met actief gas voor staal. Robotlassen
       doen wij niet in Hengelo — dat gebeurt binnen de groep bij Baas Metaal.
   - vraag: Zijn jullie gecertificeerd voor laswerk?
-    antwoord: Wij werken voor lassen onder ISO 3834-2 en zijn gecertificeerd volgens EN 1090-1. Daarnaast is ons
+    antwoord: Wij werken voor lassen onder ISO 3834-4 en zijn gecertificeerd volgens EN 1090-1. Daarnaast is ons
       kwaliteitssysteem gecertificeerd volgens ISO 9001. Wat dat per opdracht betekent voor vastlegging en
       controle, leest u op onze kwaliteitspagina.
   - vraag: Hoe voorkomen jullie vervorming bij het lassen?
@@ -126,7 +126,7 @@ en:
         series. We do not carry out robot welding in Hengelo — that takes place within the group at Baas
         Metaal.
     - vraag: Are you certified for welding work?
-      antwoord: For welding we work under ISO 3834-2 and we are certified to EN 1090-1. In addition, our quality
+      antwoord: For welding we work under ISO 3834-4 and we are certified to EN 1090-1. In addition, our quality
         system is certified to ISO 9001. What that means per order for documentation and inspection is set out
         on our quality page.
     - vraag: How do you prevent distortion when welding?
@@ -148,7 +148,7 @@ en:
     - label: Laser welding
       value: narrow seam with little distortion
     - label: Standards
-      value: welding under ISO 3834-2, certified to EN 1090-1
+      value: welding under ISO 3834-4, certified to EN 1090-1
     - label: Finishing, stainless steel
       value: remove heat tint and passivate
     - label: Finishing, aluminium and steel
@@ -217,7 +217,7 @@ de:
         schneller bei dickerem Material und größeren Serien. Roboterschweißen führen wir nicht in Hengelo aus
         — das geschieht innerhalb der Gruppe bei Baas Metaal.
     - vraag: Sind Sie für Schweißarbeiten zertifiziert?
-      antwoord: Für das Schweißen arbeiten wir nach ISO 3834-2 und sind nach EN 1090-1 zertifiziert. Darüber hinaus
+      antwoord: Für das Schweißen arbeiten wir nach ISO 3834-4 und sind nach EN 1090-1 zertifiziert. Darüber hinaus
         ist unser Qualitätssystem nach ISO 9001 zertifiziert. Was das pro Auftrag für Dokumentation und
         Prüfung bedeutet, lesen Sie auf unserer Qualitätsseite.
     - vraag: Wie vermeiden Sie Verzug beim Schweißen?
@@ -239,7 +239,7 @@ de:
     - label: Laserschweißen
       value: schmale Naht mit wenig Verzug
     - label: Normen
-      value: Schweißen nach ISO 3834-2, zertifiziert nach EN 1090-1
+      value: Schweißen nach ISO 3834-4, zertifiziert nach EN 1090-1
     - label: Nachbehandlung Edelstahl
       value: Anlauffarben entfernen und passivieren
     - label: Nachbehandlung Aluminium und Stahl
@@ -264,7 +264,7 @@ specs:
   - label: Laserlassen
     value: smalle naad met weinig vervorming
   - label: Normen
-    value: lassen onder ISO 3834-2, gecertificeerd volgens EN 1090-1
+    value: lassen onder ISO 3834-4, gecertificeerd volgens EN 1090-1
   - label: Nabehandeling RVS
     value: aanloopkleuren verwijderen en passiveren
   - label: Nabehandeling aluminium en staal
