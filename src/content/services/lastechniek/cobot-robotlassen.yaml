@@ -130,7 +130,7 @@ faq:
       Wij. U heeft één opdracht en één aanspreekpunt. Wij verzorgen de
       ingangscontrole, de maatcontrole en het samenstellen, en zijn
       aanspreekbaar op de maatvoering van het geheel. Ons kwaliteitssysteem is
-      ISO 9001-gecertificeerd en voor laswerk werken wij onder ISO 3834-2.
+      ISO 9001-gecertificeerd en voor laswerk werken wij onder ISO 3834-4.
 related:
   - slug: plaatwerk/lassen
     label: Lassen
@@ -273,7 +273,7 @@ en:
         We are. You have a single order and a single point of contact. We handle
         incoming inspection, dimensional inspection and assembly, and are
         accountable for the dimensions of the whole. Our quality system is
-        certified to ISO 9001 and for welding we work under ISO 3834-2.
+        certified to ISO 9001 and for welding we work under ISO 3834-4.
   related:
     - label: Welding
       desc: All welding methods.
@@ -416,7 +416,7 @@ de:
         Wir. Sie haben einen Auftrag und einen Ansprechpartner. Wir übernehmen
         Eingangskontrolle, Maßkontrolle und Zusammenbau und sind für die
         Maßhaltigkeit des Ganzen verantwortlich. Unser Qualitätssystem ist nach
-        ISO 9001 zertifiziert, beim Schweißen arbeiten wir nach ISO 3834-2.
+        ISO 9001 zertifiziert, beim Schweißen arbeiten wir nach ISO 3834-4.
   related:
     - label: Schweißen
       desc: Alle Schweißverfahren.

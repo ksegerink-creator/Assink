@@ -68,7 +68,7 @@ specs:
       Trumpf TruLaser Tube 3000 — uitsparingen, verstekken en pasvormen direct
       uit de machine
   - label: Laswerk
-    value: onder ISO 3834-2, de norm voor kwaliteitseisen aan smeltlassen
+    value: onder ISO 3834-4, de norm voor kwaliteitseisen aan smeltlassen
   - label: Draagconstructies
     value: EN 1090-1; staal- en aluminiumconstructies CE-conform
   - label: In de praktijk
@@ -112,7 +112,7 @@ faq:
     antwoord: >-
       Ja. Wij zijn gecertificeerd voor EN 1090-1, de norm voor de uitvoering van
       staal- en aluminiumconstructies met CE-markering. Voor het laswerk zelf
-      werken wij onder ISO 3834-2 en ons kwaliteitssysteem is ISO
+      werken wij onder ISO 3834-4 en ons kwaliteitssysteem is ISO
       9001-gecertificeerd.
   - vraag: Verzorgen jullie ook de oppervlaktebehandeling?
     antwoord: >-
@@ -215,7 +215,7 @@ en:
         off the machine
     - label: Welding
       value: >-
-        under ISO 3834-2, the standard for quality requirements in fusion
+        under ISO 3834-4, the standard for quality requirements in fusion
         welding
     - label: Load-bearing structures
       value: EN 1090-1; steel and aluminium structures CE-compliant
@@ -260,7 +260,7 @@ en:
       antwoord: >-
         Yes. We are certified to EN 1090-1, the standard for the execution of
         steel and aluminium structures with CE marking. For the welding itself
-        we work under ISO 3834-2, and our quality system is certified to ISO
+        we work under ISO 3834-4, and our quality system is certified to ISO
         9001.
     - vraag: Do you also take care of the surface treatment?
       antwoord: >-
@@ -356,7 +356,7 @@ de:
         direkt aus der Maschine
     - label: Schweißarbeiten
       value: >-
-        nach ISO 3834-2, der Norm für Qualitätsanforderungen beim
+        nach ISO 3834-4, der Norm für Qualitätsanforderungen beim
         Schmelzschweißen
     - label: Tragende Konstruktionen
       value: EN 1090-1; Stahl- und Aluminiumkonstruktionen CE-konform
@@ -404,7 +404,7 @@ de:
       antwoord: >-
         Ja. Wir sind nach EN 1090-1 zertifiziert, der Norm für die Ausführung
         von Stahl- und Aluminiumkonstruktionen mit CE-Kennzeichnung. Für das
-        Schweißen selbst arbeiten wir nach ISO 3834-2, unser Qualitätssystem ist
+        Schweißen selbst arbeiten wir nach ISO 3834-4, unser Qualitätssystem ist
         nach ISO 9001 zertifiziert.
     - vraag: Übernehmen Sie auch die Oberflächenbehandlung?
       antwoord: >-

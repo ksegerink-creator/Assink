@@ -26,7 +26,7 @@ body:
     en aluminium. Het plaatwerk snijden we op de laser en kanten we op de servo-elektrische kantbank;
     samenstellen en lassen gebeurt in eigen huis in Hengelo.
   - >-
-    Ons laswerk valt onder ISO 3834-2 en voor staalconstructies zijn we gecertificeerd volgens EN 1090-1.
+    Ons laswerk valt onder ISO 3834-4 en voor staalconstructies zijn we gecertificeerd volgens EN 1090-1.
     Lasmethodes leggen we vast en maatcontroles registreren we per order, zodat herleidbaar blijft hoe een
     onderdeel is gemaakt. Oppervlaktebehandeling besteden we uit aan een vaste partner.
 materials:
@@ -51,7 +51,7 @@ kenmerken:
     tekst: Van technisch vraagstuk tot maakbare constructie.
   - icoon: schild
     titel: Gecertificeerd laswerk
-    tekst: Kwaliteitsborging volgens ISO 3834-2.
+    tekst: Kwaliteitsborging volgens ISO 3834-4.
   - icoon: gewicht
     titel: Tot 10 ton
     tekst: Frames, behuizingen en complete samenstellingen.
@@ -70,7 +70,7 @@ applications:
 faq:
   - vraag: Onder welke normen werken jullie?
     antwoord: >-
-      Wij werken onder ISO 9001. Ons laswerk valt onder ISO 3834-2, en voor staalconstructies zijn we
+      Wij werken onder ISO 9001. Ons laswerk valt onder ISO 3834-4, en voor staalconstructies zijn we
       gecertificeerd volgens EN 1090-1. Stelt uw project aanvullende eisen, geef die dan vooraf aan, dan
       beoordelen we of en hoe we daaraan kunnen voldoen.
   - vraag: Is herleidbaar hoe een onderdeel gemaakt is?
@@ -96,7 +96,7 @@ seo:
   title: Gelaste constructies voor defensie
   description: >-
     Frames, behuizingen en gelaste samenstellingen tot 10 ton voor defensie in staal, RVS en aluminium.
-    Laswerk onder ISO 3834-2, EN 1090-1 gecertificeerd.
+    Laswerk onder ISO 3834-4, EN 1090-1 gecertificeerd.
 translated:
   - nl
   - en
@@ -120,7 +120,7 @@ en:
       stainless steel and aluminium. Sheet metal is laser cut and bent on the servo-electric press brake;
       assembly and welding take place in house in Hengelo.
     - >-
-      Our welding falls under ISO 3834-2 and our steel structures are certified to EN 1090-1. Welding
+      Our welding falls under ISO 3834-4 and our steel structures are certified to EN 1090-1. Welding
       procedures are documented and dimensional inspections recorded per order, so it stays traceable how a
       part was made. Surface treatment is outsourced to a regular partner.
   materials:
@@ -143,7 +143,7 @@ en:
     - titel: Complex custom work
       tekst: From technical question to buildable structure.
     - titel: Certified welding
-      tekst: Quality assurance to ISO 3834-2.
+      tekst: Quality assurance to ISO 3834-4.
     - titel: Up to 10 tonnes
       tekst: Frames, enclosures and complete assemblies.
     - titel: Demonstrable quality
@@ -160,7 +160,7 @@ en:
   faq:
     - vraag: Which standards do you work to?
       antwoord: >-
-        We work under ISO 9001. Our welding falls under ISO 3834-2, and for steel structures we are certified
+        We work under ISO 9001. Our welding falls under ISO 3834-4, and for steel structures we are certified
         to EN 1090-1. If your project has additional requirements, state them in advance and we will assess
         whether and how we can meet them.
     - vraag: Is it traceable how a part was made?
@@ -183,7 +183,7 @@ en:
     title: Welded structures for defence
     description: >-
       Frames, enclosures and welded assemblies up to 10 tonnes for defence in steel, stainless steel and
-      aluminium. Welding under ISO 3834-2, EN 1090-1 certified.
+      aluminium. Welding under ISO 3834-4, EN 1090-1 certified.
 de:
   title: Wehrtechnik
   kicker: Branche
@@ -203,7 +203,7 @@ de:
       Stahl, Edelstahl und Aluminium. Das Blech schneiden wir auf dem Laser und kanten es auf der
       servoelektrischen Abkantpresse; Zusammenbau und Schweißen erfolgen im eigenen Haus in Hengelo.
     - >-
-      Unsere Schweißarbeiten fallen unter ISO 3834-2, für Stahlkonstruktionen sind wir nach EN 1090-1
+      Unsere Schweißarbeiten fallen unter ISO 3834-4, für Stahlkonstruktionen sind wir nach EN 1090-1
       zertifiziert. Schweißanweisungen werden festgelegt und Maßkontrollen je Auftrag erfasst, sodass
       nachvollziehbar bleibt, wie ein Teil gefertigt wurde. Die Oberflächenbehandlung vergeben wir an einen
       festen Partner.
@@ -227,7 +227,7 @@ de:
     - titel: Komplexe Sonderanfertigung
       tekst: Von der technischen Frage zur fertigbaren Konstruktion.
     - titel: Zertifiziertes Schweißen
-      tekst: Qualitätssicherung nach ISO 3834-2.
+      tekst: Qualitätssicherung nach ISO 3834-4.
     - titel: Bis 10 Tonnen
       tekst: Rahmen, Gehäuse und komplette Baugruppen.
     - titel: Nachweisbare Qualität
@@ -244,7 +244,7 @@ de:
   faq:
     - vraag: Nach welchen Normen arbeiten Sie?
       antwoord: >-
-        Wir arbeiten nach ISO 9001. Unsere Schweißarbeiten fallen unter ISO 3834-2, und für
+        Wir arbeiten nach ISO 9001. Unsere Schweißarbeiten fallen unter ISO 3834-4, und für
         Stahlkonstruktionen sind wir nach EN 1090-1 zertifiziert. Stellt Ihr Projekt zusätzliche
         Anforderungen, geben Sie diese vorab an, dann prüfen wir, ob und wie wir sie erfüllen können.
     - vraag: Ist nachvollziehbar, wie ein Teil hergestellt wurde?
@@ -268,4 +268,4 @@ de:
     title: Schweißkonstruktionen für Wehrtechnik
     description: >-
       Rahmen, Gehäuse und Schweißbaugruppen bis 10 t für die Wehrtechnik in Stahl, Edelstahl und Aluminium.
-      Schweißen nach ISO 3834-2, EN 1090-1 zertifiziert.
+      Schweißen nach ISO 3834-4, EN 1090-1 zertifiziert.

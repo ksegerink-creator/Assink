@@ -1,23 +1,18 @@
-title: 'ISO 3834-2 en EN 1090-1: wat betekenen ze voor uw laswerk?'
-slug: iso-3834-2-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk
+title: 'ISO 3834-4 en EN 1090-1: wat betekenen ze voor uw laswerk?'
+slug: iso-3834-4-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk
 date: '2026-11-23'
 intro: >-
   Wie <a href="/plaatwerk/lassen/">laswerk</a> uitbesteedt, krijgt vroeg of laat te maken met certificeringen als
-  ISO 3834-2 en EN 1090-1. Voor een inkoper of werkvoorbereider is het niet
+  ISO 3834-4 en EN 1090-1. Voor een inkoper of werkvoorbereider is het niet
   altijd direct duidelijk wat deze normen concreet betekenen voor een order. In
   dit artikel leggen we in gewone taal uit waar beide normen op toezien en wat u
   er als opdrachtgever daadwerkelijk aan heeft. Assink & Schipholt is
-  gecertificeerd volgens ISO 9001, ISO 3834-2 en EN 1090-1.
+  gecertificeerd volgens ISO 9001, ISO 3834-4 en EN 1090-1.
 secties:
-  - kop: 'ISO 3834-2: kwaliteitseisen voor smeltlassen'
+  - kop: 'ISO 3834-4: kwaliteitseisen voor smeltlassen'
     alineas:
       - >-
-        ISO 3834-2 is een internationale norm die eisen stelt aan de
-        kwaliteitsbeheersing rond smeltlassen, zoals TIG, MIG en MAG. Het gaat
-        niet om een losse keuring van een eindproduct, maar om het hele proces
-        eromheen: hoe een lasbedrijf lasmethodes vastlegt, hoe lassers
-        gekwalificeerd worden, hoe materialen en lasconsumables beheerd worden,
-        en hoe afwijkingen worden opgevolgd.
+        ISO 3834 is de internationale normenreeks voor kwaliteitseisen aan smeltlassen, zoals TIG, MIG en MAG. De reeks kent verschillende niveaus; Assink & Schipholt is gecertificeerd volgens ISO 3834-4. Het gaat niet om een losse keuring van een eindproduct, maar om het beheersen van het lasproces zelf.
       - >-
         Voor een opdrachtgever betekent dit dat een gecertificeerd bedrijf niet
         ad hoc last, maar werkt volgens vastgelegde en herhaalbare procedures.
@@ -73,11 +68,9 @@ secties:
         van RVS na het lassen</a>.
     lijst: []
 faq:
-  - vraag: Is ISO 3834-2 hetzelfde als een laskeuring per product?
+  - vraag: Is ISO 3834-4 hetzelfde als een laskeuring per product?
     antwoord: >-
-      Nee. ISO 3834-2 stelt eisen aan het hele proces rond smeltlassen, zoals
-      vastgelegde lasmethodes, kwalificatie van lassers en materiaalbeheer, in
-      plaats van een losse keuring achteraf per product.
+      Nee. ISO 3834 gaat over de beheersing van het lasproces en niet over een losse keuring achteraf per product. Assink & Schipholt is gecertificeerd volgens ISO 3834-4.
   - vraag: Wanneer is EN 1090-1 van toepassing?
     antwoord: >-
       EN 1090-1 is van toepassing op constructieve staal- en
@@ -90,14 +83,12 @@ faq:
       uw order.
   - vraag: Borgt certificering ook de herleidbaarheid van materiaal?
     antwoord: >-
-      Ja, zowel ISO 3834-2 als EN 1090-1 vereisen dat materiaal en proces per
-      order herleidbaar zijn, zodat achteraf duidelijk is welk materiaal en
-      welke lasmethode gebruikt zijn.
+      Voor dragende staalconstructies vraagt EN 1090-1 dat materiaal en proces per order herleidbaar zijn, zodat achteraf duidelijk is welk materiaal en welke lasmethode gebruikt zijn.
 gepubliceerd: true
 diensten:
   - plaatwerk/lassen
 seo:
-  title: 'ISO 3834-2 en EN 1090-1: betekenis voor uw laswerk'
+  title: 'ISO 3834-4 en EN 1090-1: betekenis voor uw laswerk'
   description: >-
-    Wat betekenen ISO 3834-2 en EN 1090-1 voor een inkoper? Uitleg over
+    Wat betekenen ISO 3834-4 en EN 1090-1 voor een inkoper? Uitleg over
     lasmethodes, lasserskwalificatie, maatcontrole en herleidbaarheid per order.

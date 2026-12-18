@@ -205,7 +205,7 @@ export const ARTIKEL_EIGENAAR: Record<string, EigenaarSleutel> = {
   "rvs-frame-laten-maken-wat-de-werkvoorbereider-van-u-nodig-heeft": "rvsConstructies",
   "puntlassen-of-laserlassen-bij-rvs-wanneer-kies-je-wat": "lassen",
   "tig-mig-of-mag-lassen-welk-lasproces-past-bij-welk-materiaal": "lassen",
-  "iso-3834-2-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk": "lassen",
+  "iso-3834-4-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk": "lassen",
   "gegalvaniseerd-staal-lasersnijden-en-lassen-waar-let-je-op": "lassen",
   "persmoeren-of-trekmoeren-wanneer-kies-je-welke-verbinding": "persmoeren",
   "industriele-behuizingen-op-maat-rvs-aluminium": "behuizing",
