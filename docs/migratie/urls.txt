@@ -1,5 +1,5 @@
 # Alle pagina's uit de sitemap van de Apache-build
-# Gegenereerd met: node scripts/url-lijst.mjs --build (2026-12-02)
+# Gegenereerd met: node scripts/url-lijst.mjs --build (2026-12-18)
 # Redirects van oude URL's staan niet hier maar in src/data/redirects.ts;
 # scripts/check-apache.mjs controleert die apart.
 /
@@ -98,13 +98,15 @@
 /kennisbank/aluminium-lassen-waarom-warmte-inbreng-bepaalt-of-het-maatvast-blijft/
 /kennisbank/aluminium-plaatbewerking-wat-anders-gaat-dan-bij-staal-en-rvs/
 /kennisbank/een-metaalbedrijf-kiezen-in-twente-waar-let-een-inkoper-op/
+/kennisbank/gegalvaniseerd-staal-lasersnijden-en-lassen-waar-let-je-op/
 /kennisbank/glasparelstralen-van-rvs-en-aluminium-wanneer-kies-je-ervoor/
 /kennisbank/industriele-behuizingen-op-maat-rvs-aluminium/
-/kennisbank/iso-3834-2-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk/
+/kennisbank/iso-3834-4-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk/
 /kennisbank/lasersnijden-versus-buislasersnijden-wanneer-kiest-u-wat/
 /kennisbank/machinebouw-uitbesteden-ervaren-metaalpartner/
 /kennisbank/ontbramen-van-plaatwerk-waarom-die-stap-niet-overgeslagen-mag-worden/
 /kennisbank/persmoeren-of-trekmoeren-wanneer-kies-je-welke-verbinding/
+/kennisbank/precisieplaatwerk-voor-de-semiconindustrie-afwerking-en-maatvoering/
 /kennisbank/puntlassen-of-laserlassen-bij-rvs-wanneer-kies-je-wat/
 /kennisbank/rvs-304-of-316-welke-kies-je-voor-plaatwerk-en-laswerk/
 /kennisbank/rvs-frame-laten-maken-wat-de-werkvoorbereider-van-u-nodig-heeft/
