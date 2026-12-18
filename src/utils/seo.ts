@@ -176,10 +176,17 @@ export function jobPostingJsonLd(
   site: URL | string,
   job: {
     title: string;
+    /** Volledige vacaturetekst als HTML; Google eist taken, profiel en voorwaarden. */
     description: string;
     employmentType?: string;
-    datePosted?: string;
+    datePosted: string;
     validThrough?: string;
+    /** Canonieke URL van de vacaturepagina. */
+    url?: string;
+    /** Slug van de vacature, voor identifier.value. */
+    slug?: string;
+    /** Alleen true als er op de pagina zelf gesolliciteerd kan worden. */
+    directApply?: boolean;
     salaris?: { min?: number; max?: number; per: "maand" | "uur" };
   },
 ) {
@@ -190,8 +197,22 @@ export function jobPostingJsonLd(
     title: job.title,
     description: job.description,
     employmentType: googleDienstverband(job.employmentType),
-    datePosted: job.datePosted ?? String(SITE.founded),
+    datePosted: job.datePosted,
     ...(job.validThrough ? { validThrough: job.validThrough } : {}),
+    ...(job.url ? { url: job.url } : {}),
+    ...(job.slug
+      ? {
+          identifier: {
+            "@type": "PropertyValue",
+            name: SITE.legalName,
+            value: job.slug,
+          },
+        }
+      : {}),
+    // Google: alleen meegeven als het ook klopt. Loopt solliciteren via een
+    // mailto of een andere site, dan is het geen directe sollicitatie en laten
+    // we het veld weg in plaats van false te sturen.
+    ...(job.directApply ? { directApply: true } : {}),
     ...(job.salaris && (job.salaris.min || job.salaris.max)
       ? {
           baseSalary: {
@@ -206,7 +227,16 @@ export function jobPostingJsonLd(
           },
         }
       : {}),
-    hiringOrganization: { "@id": `${base}/#organization` },
+    // Verwijst naar het organisatieknooppunt dat elke pagina meekrijgt, en
+    // herhaalt name, sameAs en logo: Google leest de JobPosting los van de
+    // rest van de pagina en heeft die velden zelf nodig.
+    hiringOrganization: {
+      "@type": "Organization",
+      "@id": `${base}/#organization`,
+      name: SITE.legalName,
+      sameAs: SITE.url,
+      logo: `${base}/logos/as-logo-header.png`,
+    },
     jobLocation: {
       "@type": "Place",
       address: {

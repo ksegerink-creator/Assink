@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import { isVerlopen } from "@utils/vacature";
 import PageLayout from "@layouts/PageLayout.astro";
 import { t } from "@data/i18n";
 import IndustrialImage from "@components/media/IndustrialImage.astro";
@@ -21,7 +22,10 @@ const w = await readPage("werkenBij", locale);
 
 const nav = (slug: string) => localizePath(slug, locale);
 const vacancies = localizeEntries((await getCollection("vacancies")).sort((a, b) => a.data.order - b.data.order), locale);
-const open = vacancies.filter((v) => v.data.open);
+// Verlopen vacatures horen niet meer in het overzicht: hun pagina blijft
+// bereikbaar met een melding, maar hij staat niet langer tussen het actuele
+// aanbod en draagt ook geen JobPosting-data meer (zie src/utils/vacature.ts).
+const open = vacancies.filter((v) => v.data.open && !isVerlopen(v.data));
 ---
 <PageLayout
   title={w.seoTitel}

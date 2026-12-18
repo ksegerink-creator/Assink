@@ -24,7 +24,8 @@
     "urls:lijst": "node scripts/url-lijst.mjs",
     "check:apache": "node scripts/check-apache.mjs",
     "kb:check": "node scripts/kennisbank-check.mjs",
-    "feiten:check": "node scripts/feiten-check.mjs"
+    "feiten:check": "node scripts/feiten-check.mjs",
+    "vac:check": "node scripts/vacature-check.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",

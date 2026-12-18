@@ -725,6 +725,26 @@
       "en": "Closed",
       "de": "Geschlossen"
     },
+    "vacancyApplyBefore": {
+      "nl": "Reageren tot",
+      "en": "Apply before",
+      "de": "Bewerben bis"
+    },
+    "vacancyExpiredHead": {
+      "nl": "Deze vacature is gesloten",
+      "en": "This vacancy is closed",
+      "de": "Diese Stelle ist geschlossen"
+    },
+    "vacancyExpiredText": {
+      "nl": "De reactietermijn voor deze functie is verstreken. Bekijk hieronder welke vacatures er nu openstaan — of stuur een open sollicitatie, want wij kijken altijd naar goede vakmensen.",
+      "en": "The application period for this position has closed. See which vacancies are open now below — or send an open application; we are always interested in good people.",
+      "de": "Die Bewerbungsfrist für diese Stelle ist abgelaufen. Unten sehen Sie, welche Stellen derzeit offen sind — oder senden Sie eine Initiativbewerbung; wir suchen immer gute Fachleute."
+    },
+    "vacancyExpiredLink": {
+      "nl": "Actuele vacatures",
+      "en": "Current vacancies",
+      "de": "Aktuelle Stellen"
+    },
     "vacancyTasks": {
       "nl": "Wat je doet",
       "en": "What you will do",

@@ -83,6 +83,9 @@ jobs:
       - name: Interne links kennisbank controleren
         run: npm run kb:check
 
+      - name: Vacaturedata controleren
+        run: npm run vac:check
+
       - name: Feiten controleren
         run: npm run feiten:check
 

@@ -990,7 +990,12 @@ export default config({
         }),
         geplaatst: fields.date({
           label: "Geplaatst op",
-          description: "Voor Google for Jobs. De vacature blijft daar tot 3 maanden na de laatste publicatie van de site zichtbaar.",
+          description: "Echte plaatsingsdatum. Google for Jobs toont die, en rekent vanaf hier de houdbaarheid.",
+        }),
+        validThrough: fields.date({
+          label: "Geldig tot en met",
+          description:
+            "Laat leeg voor 90 dagen na de plaatsingsdatum. Is de datum verstreken, dan verdwijnt de vacature uit het overzicht en uit Google for Jobs; de pagina blijft bereikbaar met de melding dat de vacature gesloten is.",
         }),
         fotoBank: uitBank("Foto bij de vacature"),
         foto: pageFoto("vacatures")("Foto", "Laat leeg voor de standaardfoto bij deze vacature."),
