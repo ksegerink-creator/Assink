@@ -99,6 +99,19 @@ export const EIGENAARS = {
     label: "Machinebouw",
     anker: "machinebouw uitbesteden",
   },
+
+  // Geen dienstpagina's, maar wel de plek waar deze twee onderwerpen
+  // thuishoren: /semicon/ is een sectorpagina en /offerte/ is de aanvraag zelf.
+  semicon: {
+    slug: "semicon",
+    label: "Semicon",
+    anker: "precisieplaatwerk voor de semicon",
+  },
+  offerte: {
+    slug: "offerte",
+    label: "Offerte aanvragen",
+    anker: "offerte aanvragen",
+  },
 } as const satisfies Record<string, Eigenaar>;
 
 export type EigenaarSleutel = keyof typeof EIGENAARS;
@@ -167,6 +180,12 @@ export const ONDERWERPEN: Record<string, EigenaarSleutel> = {
   verspaning: "verspaning",
   "verspaning uitbesteden": "verspaning",
   "machinebouw uitbesteden": "machinebouw",
+  semicon: "semicon",
+  "plaatwerk semicon": "semicon",
+  "precisieplaatwerk semicon": "semicon",
+  offerte: "offerte",
+  "offerte aanvragen": "offerte",
+  "tekening aanleveren plaatwerk": "offerte",
 };
 
 /**
@@ -195,6 +214,8 @@ export const ARTIKEL_EIGENAAR: Record<string, EigenaarSleutel> = {
   "ontbramen-van-plaatwerk-waarom-die-stap-niet-overgeslagen-mag-worden": "ontbramen",
   "verspaning-uitbesteden-wat-wij-zelf-doen-en-wat-de-partner-doet": "verspaning",
   "machinebouw-uitbesteden-ervaren-metaalpartner": "machinebouw",
+  "precisieplaatwerk-voor-de-semiconindustrie-afwerking-en-maatvoering": "semicon",
+  "tekening-aanleveren-voor-plaatwerk-wat-moet-erop-staan": "offerte",
 };
 
 /**
@@ -205,12 +226,8 @@ export const ARTIKEL_EIGENAAR: Record<string, EigenaarSleutel> = {
 export const ZONDER_EIGENAAR: Record<string, string> = {
   "glasparelstralen-van-rvs-en-aluminium-wanneer-kies-je-ervoor":
     "Er is geen dienstpagina voor stralen of glasparelstralen; het staat alleen als stap op andere pagina's.",
-  "tekening-aanleveren-voor-plaatwerk-wat-moet-erop-staan":
-    "Gaat over aanleveren, niet over een bewerking. Hoort eerder bij /offerte/ dan bij een dienstpagina.",
   "een-metaalbedrijf-kiezen-in-twente-waar-let-een-inkoper-op":
     "Oriënterend artikel over leverancierskeuze; geen enkele dienstpagina is hier de logische eigenaar.",
-  "precisieplaatwerk-voor-de-semiconindustrie-afwerking-en-maatvoering":
-    "De logische eigenaar is /semicon/, maar dat is een sectorpagina en geen dienstpagina. Keuze voor de klant.",
 };
 
 /** De eigenaarpagina van een kennisbankartikel, of undefined als die er niet is. */

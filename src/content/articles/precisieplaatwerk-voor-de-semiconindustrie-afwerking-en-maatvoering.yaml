@@ -6,8 +6,7 @@ intro: >-
   gemiddelde industriële toepassingen. Frames, afschermpanelen, montageplaten en
   behuizingen moeten niet alleen functioneel zijn, maar ook maatvast en
   gelijkmatig afgewerkt, omdat onderdelen vaak op elkaar aansluiten of in nauwe
-  omgevingen worden gemonteerd. Dit artikel gaat in op wat er meespeelt bij
-  plaatwerk semicon: welke afwerkingen beschikbaar zijn, waarom maatvoering
+  omgevingen worden gemonteerd. Dit artikel gaat in op wat er meespeelt bij <a href="/semicon/">precisieplaatwerk voor de semicon</a>: welke afwerkingen beschikbaar zijn, waarom maatvoering
   volgens ISO 2768 relevant is, en wat wij wel en niet doen in het traject rond
   assemblage.
 secties:
@@ -115,7 +114,8 @@ faq:
       kunnen wij het maakproces, de maatvoering en de gewenste afwerking
       beoordelen.
 gepubliceerd: true
-diensten: []
+diensten:
+  - semicon
 seo:
   title: 'Plaatwerk semicon: afwerking en maatvoering'
   description: >-
