@@ -4,7 +4,7 @@ template: service
 group: lastechniek
 order: 41
 h1: Lassen
-intro: Van handmatig TIG-, MIG- en MAG-lassen tot laserlassen. Wij kiezen de lasmethode die past bij
+intro: Van handmatig TIG-, MIG- en MAG-lassen tot laserlassen in staal en RVS. Wij kiezen de lasmethode die past bij
   materiaal, serie en kwaliteitseis.
 fotobank: "tig-lassen"
 heroPhoto:
@@ -21,7 +21,7 @@ body:
   - De nabehandeling verschilt per materiaal. Bij RVS verwijderen we aanloopkleuren en passiveren we, zodat de
     corrosiebestendigheid rond de naad behouden blijft — <a
     href="/kennisbank/waarom-rvs-passiveren-na-het-lassen/">waarom dat nodig is</a> leggen we apart uit.
-    Aluminium en staal worden ontbraamd en waar nodig gestraald in onze straalcabine.
+    Aluminium en staal worden ontbraamd en waar nodig gestraald in onze straalcabine. Gaat het om <a href="/aluminium-lassen/">aluminium lassen</a>, kijk dan op die pagina — aluminium vraagt een andere aanpak dan staal en RVS.
 materials:
   - RVS
   - Aluminium
@@ -51,7 +51,7 @@ related:
     desc: TIG/MIG in aluminium.
 seo:
   title: Lassen — hand- en laserlassen
-  description: 'Hand- en laserlassen in RVS, aluminium en staal onder ISO 3834-2: van enkelstuks tot series, met constante lasnaadkwaliteit. Uit Hengelo, Twente.'
+  description: 'Hand- en laserlassen in staal en RVS onder ISO 3834-2: van enkelstuks tot series, met constante lasnaadkwaliteit. Uit Hengelo, Twente.'
 translated:
   - nl
 faq:

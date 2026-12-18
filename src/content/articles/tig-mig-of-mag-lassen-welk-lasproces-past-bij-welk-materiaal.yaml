@@ -2,7 +2,7 @@ title: 'TIG, MIG of MAG lassen: welk lasproces past bij welk materiaal?'
 slug: tig-mig-of-mag-lassen-welk-lasproces-past-bij-welk-materiaal
 date: '2026-12-01'
 intro: >-
-  Bij elke laswerkaanvraag speelt dezelfde vraag: welk lasproces past bij dit
+  Bij elke aanvraag voor <a href="/plaatwerk/lassen/">laswerk</a> speelt dezelfde vraag: welk lasproces past bij dit
   materiaal en dit onderdeel? TIG, MIG en MAG lassen verschillen in
   warmte-inbreng, snelheid en afwerking, en die verschillen bepalen de keuze
   meer dan persoonlijke voorkeur. In dit artikel zetten we de drie processen
@@ -108,7 +108,8 @@ faq:
       ontbramen en waar nodig glasparelstralen, om de beschermende oxidelaag te
       herstellen.
 gepubliceerd: true
-diensten: []
+diensten:
+  - plaatwerk/lassen
 seo:
   title: 'TIG of MIG lassen: welk proces past bij uw materiaal?'
   description: >-

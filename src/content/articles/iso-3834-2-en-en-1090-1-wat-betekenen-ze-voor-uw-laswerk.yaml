@@ -2,7 +2,7 @@ title: 'ISO 3834-2 en EN 1090-1: wat betekenen ze voor uw laswerk?'
 slug: iso-3834-2-en-en-1090-1-wat-betekenen-ze-voor-uw-laswerk
 date: '2026-11-23'
 intro: >-
-  Wie laswerk uitbesteedt, krijgt vroeg of laat te maken met certificeringen als
+  Wie <a href="/plaatwerk/lassen/">laswerk</a> uitbesteedt, krijgt vroeg of laat te maken met certificeringen als
   ISO 3834-2 en EN 1090-1. Voor een inkoper of werkvoorbereider is het niet
   altijd direct duidelijk wat deze normen concreet betekenen voor een order. In
   dit artikel leggen we in gewone taal uit waar beide normen op toezien en wat u
@@ -94,7 +94,8 @@ faq:
       order herleidbaar zijn, zodat achteraf duidelijk is welk materiaal en
       welke lasmethode gebruikt zijn.
 gepubliceerd: true
-diensten: []
+diensten:
+  - plaatwerk/lassen
 seo:
   title: 'ISO 3834-2 en EN 1090-1: betekenis voor uw laswerk'
   description: >-

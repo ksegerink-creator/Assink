@@ -10,6 +10,14 @@ import { imageFor } from "@data/images";
 import { articleJsonLd } from "@utils/seo";
 import { SITE } from "@data/site";
 import { t } from "@data/i18n";
+import { eigenaarVoorArtikel, eigenaarPad } from "@data/onderwerp-eigenaar";
+
+/**
+ * De intro mag sinds de interne-linkactie HTML bevatten (één contextuele link
+ * naar de eigenaarpagina). In de meta-description en de structured data hoort
+ * die opmaak niet thuis, dus daar halen we de tags eruit.
+ */
+const zonderHtml = (tekst: string) => tekst.replace(/<[^>]+>/g, "");
 
 /** Kennisbank-artikel. Nederlandstalig (zie kennisbank/index.astro). */
 export async function getStaticPaths() {
@@ -46,7 +54,7 @@ const articleImgSrc = (await getImage({ src: ogPhoto, width: 1200, height: 630, 
 const jsonld: unknown[] = [
   articleJsonLd(site, {
     headline: a.title,
-    description: a.seo?.description || a.intro,
+    description: a.seo?.description || zonderHtml(a.intro),
     datePublished: a.date,
     image: new URL(articleImgSrc, site).href,
   }),
@@ -64,10 +72,17 @@ if (a.faq.length > 0) {
     })),
   });
 }
+
+/**
+ * De dienstpagina die eigenaar is van dit onderwerp. Staat in
+ * src/data/onderwerp-eigenaar.ts; is er geen eigenaar, dan blijft het blok
+ * "Laten maken?" weg in plaats van naar iets willekeurigs te wijzen.
+ */
+const eigenaar = eigenaarVoorArtikel(a.slug);
 ---
 <PageLayout
   title={a.seo?.title || a.title}
-  description={a.seo?.description || a.intro}
+  description={a.seo?.description || zonderHtml(a.intro)}
   canonicalSlug={`kennisbank/${a.slug}`}
   trail={[{ label: "Kennisbank", slug: "kennisbank" }, { label: a.title, slug: `kennisbank/${a.slug}` }]}
   ogPhoto={ogPhoto}
@@ -79,7 +94,7 @@ if (a.faq.length > 0) {
       <div class="wrap">
         <span class="mono art-hero__meta">Kennisbank · {datum(a.date)}</span>
         <h1>{a.title}</h1>
-        <p class="art-hero__lead">{a.intro}</p>
+        <p class="art-hero__lead" set:html={a.intro} />
       </div>
     </section>
 
@@ -114,6 +129,24 @@ if (a.faq.length > 0) {
         </div>
       </section>
     )}
+
+    {eigenaar && (
+      <section class="sec tight">
+        <div class="wrap art-grid">
+          <h2 class="art-sec__h rv">Laten maken?</h2>
+          <div class="rv lm">
+            <p>
+              Dit artikel gaat over wat wij dagelijks maken. Wilt u dit laten uitvoeren, kijk dan op
+              <a href={eigenaarPad(eigenaar)}>{eigenaar.anker}</a> of leg uw aanvraag direct aan ons voor.
+            </p>
+            <div class="lm__acts">
+              <a class="btn" href={eigenaarPad(eigenaar)}>{eigenaar.label}</a>
+              <a class="btn ghost" href="/contact/">Contact</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    )}
   </article>
 
   <CtaBand />
@@ -143,6 +176,9 @@ if (a.faq.length > 0) {
     content: ""; position: absolute; left: 0; top: .68em;
     width: 13px; height: 1px; background: var(--blue);
   }
+
+  .lm p { color: var(--ink-2); max-width: 46em; }
+  .lm__acts { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
 
   .art-faq { border-bottom: 1px solid var(--line); }
   .art-faq summary {

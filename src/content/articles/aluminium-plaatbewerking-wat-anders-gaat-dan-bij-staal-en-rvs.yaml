@@ -13,7 +13,7 @@ secties:
   - kop: 'Lasersnijden: andere instellingen per dikte'
     alineas:
       - >-
-        Aluminium snijden wij op onze Trumpf TruLaser 3040, een fiberlaser van 4
+        Bij <a href="/plaatwerk/aluminium/">aluminium plaatbewerking</a> snijden wij op onze Trumpf TruLaser 3040, een fiberlaser van 4
         kW die ook staal, RVS en gegalvaniseerd staal verwerkt. Bij aluminium
         liggen vermogen, snijgassnelheid en focus anders dan bij staal of RVS,
         omdat het materiaal warmte snel afvoert en reflectie geeft die bij de
@@ -105,7 +105,8 @@ faq:
       Wij werken met een PDF-tekening in combinatie met een 3D STEP-bestand. Op
       basis daarvan kunnen wij dikte, afmeting en gewenste afwerking beoordelen.
 gepubliceerd: true
-diensten: []
+diensten:
+  - plaatwerk/aluminium
 seo:
   title: 'Aluminium plaatbewerking: verschillen met staal en RVS'
   description: >-

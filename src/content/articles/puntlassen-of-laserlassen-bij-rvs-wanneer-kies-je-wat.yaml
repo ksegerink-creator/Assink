@@ -3,7 +3,7 @@ slug: puntlassen-of-laserlassen-bij-rvs-wanneer-kies-je-wat
 date: '2026-09-14'
 intro: >-
   Bij het verbinden van RVS-plaatwerk zijn puntlassen (weerstandlassen) en
-  laserlassen twee veelgebruikte technieken, maar ze verschillen sterk in
+  laserlassen twee veelgebruikte technieken in ons <a href="/plaatwerk/lassen/">laswerk</a>, maar ze verschillen sterk in
   warmte-inbreng, vervorming en de zichtbaarheid van de naad. Voor technische
   inkopers en werkvoorbereiders is het belangrijk te weten welke techniek bij
   welke toepassing past, voordat een keuze in de tekening wordt vastgelegd. In
@@ -134,8 +134,8 @@ faq:
       zone te waarborgen.
 gepubliceerd: true
 diensten:
-  - plaatwerk/laserlassen
   - plaatwerk/lassen
+  - plaatwerk/laserlassen
 seo:
   title: Puntlassen of laserlassen bij RVS
   description: >-

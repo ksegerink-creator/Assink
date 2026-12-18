@@ -11,7 +11,7 @@ secties:
   - kop: 'Tekening of 3D-model: welk formaat'
     alineas:
       - >-
-        Voor een frame of samenstelling is een 3D-model (STEP is de meest
+        Voor een <a href="/rvs-constructies/">RVS frame</a> of samenstelling is een 3D-model (STEP is de meest
         bruikbare indeling) de basis voor de calculatie en de werkvoorbereiding.
         Daarnaast is een 2D-tekening nodig met de maten die echt vastliggen,
         lasnaadaanduidingen en eventuele oppervlaktebehandeling. Ontbreekt het
